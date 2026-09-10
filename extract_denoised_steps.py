@@ -18,8 +18,8 @@ from train_sd35_lora_mv import import_model_class, tokenize_prompt, encode_promp
 BASE_MODEL_PATH = "stabilityai/stable-diffusion-3.5-medium"            # e.g. /path/to/stable-diffusion-3.5-medium
 CHECKPOINT_PATH = "runs/sd35-mv-sbs-fft-csaw-better-40k-emd-1e-1-cosine/transformer"            # e.g. /path/to/output_dir (LoRA) OR /path/to/output_dir/transformer (full)
 CHECKPOINT_TYPE = "full_transformer"        # "lora" or "full_transformer"
-CC_IMAGE_PATH = "./data/CSAW-CC-resized-1024/train/00817_20990909_L_CC_4_resized.png"              # e.g. /path/to/cc.png
-MLO_IMAGE_PATH = "./data/CSAW-CC-resized-1024/train/00817_20990909_L_MLO_4_resized.png"             # e.g. /path/to/mlo.png
+CC_IMAGE_PATH = "./data/CSAW-CC-resized-1024/train/REDACTED_SAMPLE_L_CC_4_resized.png"              # e.g. /path/to/cc.png
+MLO_IMAGE_PATH = "./data/CSAW-CC-resized-1024/train/REDACTED_SAMPLE_L_MLO_4_resized.png"             # e.g. /path/to/mlo.png
 OUTPUT_DIR = "./tmp/intermediate_denoising"                 # e.g. /path/to/save/one_step_outputs
 
 PROMPT = "Two healthy left breast mammograms, the first image is cc view and the second image is the opposite view"                     # fill with your report/prompt text

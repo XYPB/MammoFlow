@@ -1,0 +1,59 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=SD3.5-LoRA-FFT-CSAW-Short-512-Strict
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=6
+#SBATCH --mem-per-cpu=15g
+#SBATCH --partition gpu
+#SBATCH --nodes 1
+#SBATCH --gpus a100:1
+#SBATCH --constraint a100-80g
+#SBATCH --output=logs/%x_%j.out
+
+cd ~/project/mammo_sd
+module load miniconda
+conda activate diffuser
+git pull
+
+export MODEL_NAME="stabilityai/stable-diffusion-3.5-medium"
+export CUDA_VISIBLE_DEVICES=0
+# export ACCELERATE_CONFIG_FILE="config/2gpu_config.yaml"
+# export ACCELERATE_CONFIG_FILE="config/1gpu_config.yaml"
+export ACCELERATE_CONFIG_FILE="config/1gpu_no_ds_config.yaml"
+
+export DATASET_DIR="/home/yd344/project/mammo_sd/data/CSAW-CC-resized-1024/train"
+export WANDB_NAME="sd35-csaw-fft-short-strict"
+
+accelerate launch --config_file $ACCELERATE_CONFIG_FILE train_sd35_lora.py \
+  --pretrained_model_name_or_path=$MODEL_NAME \
+  --train_data_dir=$DATASET_DIR \
+  --resolution=512 --center_crop \
+  --train_batch_size=4 \
+  --gradient_accumulation_steps=4 --gradient_checkpointing \
+  --max_train_steps=20000 \
+  --checkpointing_steps=500 \
+  --learning_rate=1e-05 --lr_scheduler="constant" --lr_warmup_steps=0 \
+  --mixed_precision="fp16" \
+  --short_caption \
+  --seed=42 \
+  --full_finetune \
+  --num_validation_images 128 \
+  --report_to="wandb" \
+  --strict_prompt \
+  --checkpointing_steps=5000 \
+  --resume_from_checkpoint="latest" \
+  --dataloader_num_workers=4 \
+  --output_dir="runs/sd35-csaw-model-fft-short-strict"
+
+python inference_sd35_lora.py --pretrained_model_name_or_path="stabilityai/stable-diffusion-3.5-medium" --full_finetune --finetuned_transformer_path "runs/sd35-csaw-model-fft-short-strict/transformer" --train_data_dir="/home/yd344/project/mammo_sd/data/CSAW-CC-resized-1024/train" --short_caption --resolution=512 --cancer_ratio 1.0 --num_inference_images 200 --output_dir "runs/sd35-csaw-model-fft-short-strict/inference_100_cancer" --seed=42 --mixed_precision="fp16" --num_inference_steps 100 --batch_size 16
+
+python inference_sd35_lora.py --pretrained_model_name_or_path="stabilityai/stable-diffusion-3.5-medium" --full_finetune --finetuned_transformer_path "runs/sd35-csaw-model-fft-short-strict/transformer" --train_data_dir="/home/yd344/project/mammo_sd/data/CSAW-CC-resized-1024/train" --short_caption --resolution=512 --cancer_ratio -1 --num_inference_images 200 --output_dir "runs/sd35-csaw-model-fft-short-strict/inference_100_raw" --seed=42 --mixed_precision="fp16" --num_inference_steps 100 --batch_size 16
+
+python inference_sd35_lora.py --pretrained_model_name_or_path="stabilityai/stable-diffusion-3.5-medium" --full_finetune --finetuned_transformer_path "runs/sd35-csaw-model-fft-short-strict/transformer" --train_data_dir="/home/yd344/project/mammo_sd/data/CSAW-CC-resized-1024/train" --short_caption --resolution=512 --cancer_ratio 0.5 --num_inference_images 200 --output_dir "runs/sd35-csaw-model-fft-short-strict/inference_100" --seed=42 --mixed_precision="fp16" --num_inference_steps 100 --batch_size 16

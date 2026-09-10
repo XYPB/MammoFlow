@@ -1,0 +1,90 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{sung2021global}
+\citation{wang2023dual,yamazaki2022two,petrini2022breast,ghosh2024mammo,du2025geometry}
+\citation{chang2025artificial}
+\@writefile{toc}{\contentsline {title}{MammoFlow: Multiview Mammogram Synthesis with Anatomically Consistent Flow Matching}{1}{chapter.1}\protected@file@percent }
+\@writefile{toc}{\authcount {6}}
+\@writefile{toc}{\contentsline {author}{ Yuexi Du \and Leya Barrientos \and Laura Sheiman \and John Lewin \and \unskip \ \ignorespaces  Hemant Tagare \and Nicha C. Dvornek  }{1}{chapter.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1.1}\protected@file@percent }
+\citation{walsh2022comparison}
+\citation{sorkhei2021csaw}
+\citation{heng2024survey}
+\citation{montoya2024mam,garrucho2023high}
+\citation{li2025bidirectional}
+\citation{garza2025mammorgb}
+\citation{esser2024scaling}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces {\bf  Multiview Mammography} (a) Multiview mammograms project a shared 3D volume. (b) Total tissue intensity is conserved across corresponding anteroposterior (AP) slices. (c) Aligned AP-axis distributions demonstrate high cross-view correlation.}}{2}{figure.1.1}\protected@file@percent }
+\newlabel{fig:teaser}{{1}{2}{{\bf Multiview Mammography} (a) Multiview mammograms project a shared 3D volume. (b) Total tissue intensity is conserved across corresponding anteroposterior (AP) slices. (c) Aligned AP-axis distributions demonstrate high cross-view correlation}{figure.1.1}{}}
+\newlabel{fig:teaser@cref}{{[figure][1][]1}{[1][1][]2}}
+\citation{liu2022flow,lipman2022flow}
+\citation{kingma2013auto}
+\citation{liu2022flow,esser2024scaling}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces {\bf  Proposed Multiview Mammogram Synthesis Pipeline} We propose to use the tissue correspondence relationship of the ground-truth images to guide the rectified flow (RF) training process. Besides the Conditional RF loss $\mathcal  {L}_{CRF}$, we further optimize the Earth-Mover's Distance (EMD) loss over the denoised images. We use the Temporal Loss Scheduler to reduce the influence of a blurry reconstructed image during training.}}{3}{figure.1.2}\protected@file@percent }
+\newlabel{fig:method}{{2}{3}{{\bf Proposed Multiview Mammogram Synthesis Pipeline} We propose to use the tissue correspondence relationship of the ground-truth images to guide the rectified flow (RF) training process. Besides the Conditional RF loss $\mathcal {L}_{CRF}$, we further optimize the Earth-Mover's Distance (EMD) loss over the denoised images. We use the Temporal Loss Scheduler to reduce the influence of a blurry reconstructed image during training}{figure.1.2}{}}
+\newlabel{fig:method@cref}{{[figure][2][]2}{[1][2][]3}}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Methods}{3}{section.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Conditional Flow Matching}{3}{subsection.1.2.1}\protected@file@percent }
+\citation{sweeney2018review}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}EMD-Driven Alignment}{4}{subsection.1.2.2}\protected@file@percent }
+\citation{Strand2022CSAW-CC}
+\citation{nguyen2023vindr}
+\citation{rsna-breast-cancer-detection}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Multiview EMD Regularization}{5}{subsection.1.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}Experiments}{5}{section.1.3}\protected@file@percent }
+\newlabel{sec:experiment}{{3}{5}{Experiments}{section.1.3}{}}
+\newlabel{sec:experiment@cref}{{[section][3][]3}{[1][5][]5}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Experimental Settings}{5}{subsection.1.3.1}\protected@file@percent }
+\citation{esser2024scaling}
+\citation{li2025bidirectional}
+\citation{garza2025mammorgb}
+\citation{Seitzer2020FID}
+\citation{konz2026frd}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces \textbf  {Image Generation Results.} We report the FID and FrD for image quality and the relative difference (\%) of mean EMD and JSD from the ground truth values to measure multiview correlation. * indicates the method requires a ground truth image as a reference. Best synthetic results are in bold.}}{6}{table.1.1}\protected@file@percent }
+\newlabel{tab:main}{{1}{6}{\textbf {Image Generation Results.} We report the FID and FrD for image quality and the relative difference (\%) of mean EMD and JSD from the ground truth values to measure multiview correlation. * indicates the method requires a ground truth image as a reference. Best synthetic results are in bold}{table.1.1}{}}
+\newlabel{tab:main@cref}{{[table][1][]1}{[1][5][]6}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces \textbf  {Ablation Study.} Performance of different multiview designs on CSAW. Best results are in bold; second best are underlined.}}{6}{table.1.2}\protected@file@percent }
+\newlabel{tab:ablation}{{2}{6}{\textbf {Ablation Study.} Performance of different multiview designs on CSAW. Best results are in bold; second best are underlined}{table.1.2}{}}
+\newlabel{tab:ablation@cref}{{[table][2][]2}{[1][5][]6}}
+\citation{tan2019efficientnet}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces \textbf  {Cancer Classification.} We add different amounts of synthetic cancer images for training breast cancer classification and report AUC-ROC on the original test set. Best results are in bold. }}{7}{table.1.3}\protected@file@percent }
+\newlabel{tab:classification}{{3}{7}{\textbf {Cancer Classification.} We add different amounts of synthetic cancer images for training breast cancer classification and report AUC-ROC on the original test set. Best results are in bold}{table.1.3}{}}
+\newlabel{tab:classification@cref}{{[table][3][]3}{[1][7][]7}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces \textbf  {Reader Study.} We report ratio (mean $\pm $ standard deviation) of identifying the multiview mammograms as real and paired. }}{7}{table.1.4}\protected@file@percent }
+\newlabel{tab:human_eval}{{4}{7}{\textbf {Reader Study.} We report ratio (mean $\pm $ standard deviation) of identifying the multiview mammograms as real and paired}{table.1.4}{}}
+\newlabel{tab:human_eval@cref}{{[table][4][]4}{[1][7][]7}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Results}{7}{subsection.1.3.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces {\bf  Qualitative Results.} We visualize two random CC/MLO pairs generated from Gaussian noise with the same prompt for each method. The first column shows GT images. Rows 1--2 show synthetic cases, and the final row plots the aligned view and AP-axis tissue distribution for case 2. The orange arrow highlights artifacts and mismatched anatomical structure. The purple arrow highlights mismatched tissue distribution.}}{8}{figure.1.3}\protected@file@percent }
+\newlabel{fig:visualize}{{3}{8}{{\bf Qualitative Results.} We visualize two random CC/MLO pairs generated from Gaussian noise with the same prompt for each method. The first column shows GT images. Rows 1--2 show synthetic cases, and the final row plots the aligned view and AP-axis tissue distribution for case 2. The orange arrow highlights artifacts and mismatched anatomical structure. The purple arrow highlights mismatched tissue distribution}{figure.1.3}{}}
+\newlabel{fig:visualize@cref}{{[figure][3][]3}{[1][8][]8}}
+\bibstyle{splncs04}
+\bibdata{ref}
+\bibcite{montoya2024mam}{1}
+\bibcite{rsna-breast-cancer-detection}{2}
+\bibcite{chang2025artificial}{3}
+\bibcite{du2025geometry}{4}
+\bibcite{esser2024scaling}{5}
+\bibcite{garrucho2023high}{6}
+\bibcite{garza2025mammorgb}{7}
+\bibcite{ghosh2024mammo}{8}
+\bibcite{heng2024survey}{9}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Discussion and Conclusion}{9}{section.1.4}\protected@file@percent }
+\bibcite{kingma2013auto}{10}
+\bibcite{konz2026frd}{11}
+\bibcite{li2025bidirectional}{12}
+\bibcite{lipman2022flow}{13}
+\bibcite{liu2022flow}{14}
+\bibcite{nguyen2023vindr}{15}
+\bibcite{petrini2022breast}{16}
+\bibcite{Seitzer2020FID}{17}
+\bibcite{sorkhei2021csaw}{18}
+\bibcite{Strand2022CSAW-CC}{19}
+\bibcite{sung2021global}{20}
+\bibcite{sweeney2018review}{21}
+\bibcite{tan2019efficientnet}{22}
+\bibcite{walsh2022comparison}{23}
+\bibcite{wang2023dual}{24}
+\bibcite{yamazaki2022two}{25}
+\gdef \@abspage@last{10}

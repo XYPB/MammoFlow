@@ -1,0 +1,19 @@
+#!/bin/bash
+
+#SBATCH --job-name=trans_embed_to_flux
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8
+#SBATCH --partition=week
+#SBATCH --time=2-00:00:00
+#SBATCH --mem-per-cpu=4g
+#SBATCH --mail-type=END,FAIL
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+cd ~/project/mammo_sd
+module load miniconda
+conda activate clip
+git pull
+
+# python transform_dataset_structure.py
+cd ~/palmer_scratch/
+zip -r EMBED_FLUX_DATASET.zip EMBED_FLUX_DATASET

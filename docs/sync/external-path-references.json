@@ -1,0 +1,673 @@
+[
+  {
+    "path_as_recorded": "/home/xypb/SRE-Conv/images/set1/input.png",
+    "references": [
+      "workspace/mammo_sd/models/losses.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/xypb/mammo_diff/runs/sd35-mv-sbs-fft-csaw-better/inference_100_1k/*.png",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/xypb/mammo_diff/runs/sd35-mv-sbs-fft-csaw-better/inference_100_1k/*.txt",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/xypb/mammo_sd/runs/sd35-mv-sbs-fft-rsna-better-40k-emd-1e-2/inference_100_1k/*.jpg",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/xypb/mammo_sd/runs/sd35-mv-sbs-fft-rsna-better-40k-emd-1e-2/inference_100_1k/*.txt",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/xypb/mammo_sd/runs/sd35-mv-sbs-fft-rsna-better-40k/inference_100_1k/*.jpg",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/xypb/mammo_sd/runs/sd35-mv-sbs-fft-rsna-better-40k/inference_100_1k/*.txt",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/.conda/envs/diffuser",
+    "references": [
+      "workspace/mammo_sd/environment.yml"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/.conda/envs/diffuser/lib/python3.10/site-packages/accelerate/utils/launch.py",
+    "references": [
+      "workspace/mammo_sd/README.md"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/$1/inference*",
+    "references": [
+      "workspace/mammo_sd/get_inference_images.sh"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/$1/inference_images.tar.gz",
+    "references": [
+      "workspace/mammo_sd/get_inference_images.sh"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/data/CSAW-CC-resized-1024",
+    "references": [
+      "workspace/mammo_sd/scripts/train_sdxl_lora.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_llr.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_short.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_short_text.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora_llr.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/data/CSAW-CC-resized-1024/train",
+    "references": [
+      "workspace/mammo_sd/scripts/dev.sbat",
+      "workspace/mammo_sd/scripts/dev_mv.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_4view_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_4view_fft_short_5e-6.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_1e-4.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_768.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_nonorm.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_10pct_sampled.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_sampled.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_large_lora16_text_short_1024_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora128_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora16_text_short_1024_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_30k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_later.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_view.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora64_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora64_short_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora64_short_1024_alpha128.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora64_short_1e-5.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_csaw_rsna_vindr_contrast_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_rsna_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_vindr_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_ch_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_ch_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_better.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_better_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_contrast_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss2.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_no_smooth.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss4.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_768.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_clahe_emd_loss2_cosine_cc_first.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine_cc_first.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_cc_first.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_768_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_cosine_a100.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_linear_a100.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss2.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_linear_a100.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_no_smooth.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_lora32_short.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/data/CSAW-CC-resized-1024/train/",
+    "references": [
+      "workspace/mammo_sd/scripts/train_sd35_lora32.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/runs/dev_mv/orig_image/aligned_image_{idx",
+    "references": [
+      "workspace/mammo_sd/train_sd35_lora_mv.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/runs/sd35-mv-sbs-fft-csaw-better-40k-emd-1e-1",
+    "references": [
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/runs/sd35-mv-sbs-fft-csaw-better-40k-emd-1e-1-no-smooth",
+    "references": [
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_no_smooth.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/runs/sd35-mv-sbs-fft-csaw-better-40k-emd-1e-2",
+    "references": [
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/runs/sd35-mv-sbs-fft-csaw-better-40k-emd-1e-2-cosine",
+    "references": [
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_cosine.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/runs/sd35-mv-sbs-fft-csaw-better-40k-emd-1e-2-linear",
+    "references": [
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_linear.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/tmp/final_image.jpg",
+    "references": [
+      "workspace/mammo_sd/train_sd35_lora_mv.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/home/yd344/project/mammo_sd/tmp/final_image_4tiled.png",
+    "references": [
+      "workspace/mammo_sd/train_sd35_lora_tiled.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/mnt/NAS2/mammo/anon_dicom",
+    "references": [
+      "workspace/mammo_sd/dataset/constants_val.py",
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/mnt/d/Yale_26SP/MICCAI",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb",
+      "workspace/mammo_sd/test.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/mnt/f/EMBED_1080_ROI_JPG/EMBED_1080_ROI_JPG/images",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/mnt/f/EMBED_1080_ROI_JPG/EMBED_1080_ROI_JPG/images/*/*/*/*/*.jpg",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/mnt/h/CSAW-CC-resized-1024/anon_annotations_nonhidden/*_mask.png",
+    "references": [
+      "workspace/mammo_sd/test.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "/mnt/j/CSAW-CC-resized-1024/data/*.png",
+    "references": [
+      "workspace/mammo_sd/pectoral-segmentation.ipynb"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/.cache",
+    "references": [
+      "workspace/mammo_sd/models/biomedclip_bert.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth",
+    "references": [
+      "workspace/mammo_sd/models/utils.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/.cache/torch/hub/checkpoints/dinov2_vitb14_reg4_pretrain.pth",
+    "references": [
+      "workspace/mammo_sd/models/utils.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/.cache/torch/hub/checkpoints/dinov2_vitl14_reg4_pretrain.pth",
+    "references": [
+      "workspace/mammo_sd/models/utils.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/.cache/torch/hub/checkpoints/dinov2_vits14_pretrain.pth",
+    "references": [
+      "workspace/mammo_sd/models/utils.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/.cache/torch/hub/checkpoints/dinov2_vits14_reg4_pretrain.pth",
+    "references": [
+      "workspace/mammo_sd/models/utils.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/hf_cache",
+    "references": [
+      "workspace/mammo_sd/dataset/constants_val.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/palmer_scratch/",
+    "references": [
+      "workspace/mammo_sd/scripts/transfer_dataset.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/palmer_scratch/EMBED_FLUX_DATASET",
+    "references": [
+      "workspace/mammo_sd/transform_dataset_structure.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/project/mammo_sd",
+    "references": [
+      "workspace/mammo_sd/scripts/finetune_sd_lora.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_dino_percep_mask.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_long.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_lpips_mask.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_1024.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_biomed.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_biomed_1024.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_vindr_no_aug_mask_32.sbat",
+      "workspace/mammo_sd/scripts/finetune_sd_lora_vindr_no_aug_mask_32_1024.sbat",
+      "workspace/mammo_sd/scripts/sampling_images.sbat",
+      "workspace/mammo_sd/scripts/train_dit_b_2_struct_lang_1024.sbat",
+      "workspace/mammo_sd/scripts/train_dit_b_2_struct_lang_mama_percep.sbat",
+      "workspace/mammo_sd/scripts/train_dit_b_2_struct_no_aug.sbat",
+      "workspace/mammo_sd/scripts/train_dit_b_2_struct_no_aug_1024.sbat",
+      "workspace/mammo_sd/scripts/train_dit_b_2_vindr_no_aug_1024.sbat",
+      "workspace/mammo_sd/scripts/train_dit_b_2_vindr_no_aug_1024_lang.sbat",
+      "workspace/mammo_sd/scripts/train_dit_b_2_vindr_no_aug_lang.sbat",
+      "workspace/mammo_sd/scripts/train_dit_b_4_struct_no_aug_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_4view_fft_rsna.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_4view_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_4view_fft_short_5e-6.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_embed.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_embed_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_embed_1e-4.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_embed_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_rsna.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_rsna_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_rsna_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_rsna_short_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_1e-4.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_768.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_nonorm.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_10pct_sampled.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_sampled.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_vindr.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_vindr_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_fft_vindr_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_large_lora16_text_short_1024_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora128_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora16_embed_1024_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora16_embed_1024_cos_lr1e4.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora16_embed_1024_cos_lr1e5.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora16_embed_text_1024_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora16_text_short_1024_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_embed.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_embed_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_embed_1024_cos_lr1e5.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_embed_1024_lr2e5.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_embed_cos_lr1e5.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_embed_lr1e5.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_embed_lr2e5.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_30k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_later.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_view.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora32_short_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora64_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora64_short_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora64_short_1024_alpha128.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_lora64_short_1e-5.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_csaw_rsna_vindr_contrast_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_rsna_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_vindr_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_ch_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_fft_rsna.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_fft_rsna_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_fft_rsna_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_ch_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_ch_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_fft_rsna.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_better.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_better_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_contrast_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss2.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_no_smooth.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss4.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_768.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_clahe_emd_loss2_cosine_cc_first.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine_cc_first.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_cc_first.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_768_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_contrast.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss2.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss3.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_40k_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine_health.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_cosine_a100.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_linear_a100.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss2.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss2_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_cosine.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_cosine_cancer.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_linear.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_linear_a100.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_no_smooth.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd35_mv_sbs_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd_meduim.sbat",
+      "workspace/mammo_sd/scripts/train_sd_meduim_no_aug_mama_percep.sbat",
+      "workspace/mammo_sd/scripts/train_sd_meduim_struct.sbat",
+      "workspace/mammo_sd/scripts/train_sd_meduim_struct_no_aug.sbat",
+      "workspace/mammo_sd/scripts/train_sd_meduim_struct_no_aug_mask.sbat",
+      "workspace/mammo_sd/scripts/train_sd_meduim_struct_no_aug_percep.sbat",
+      "workspace/mammo_sd/scripts/train_sd_meduim_vindr_no_aug.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_dinov2_percep_mask.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_lpips.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_lpips_mask.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mama_percep_ema.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mama_percep_short.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mask.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mask_biobert.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mask_biomed.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_percep.sbat",
+      "workspace/mammo_sd/scripts/train_sd_small_vindr_struct_no_aug_mama_percep.sbat",
+      "workspace/mammo_sd/scripts/train_sd_tiny.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_1024_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_1024_cos_lr1e4.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos_llr.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos_lr1e4.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_cos.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_llr.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_short.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_short_text.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_vindr.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora16_vindr_text.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora32_embed_1024.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora32_embed_1024_cos_lr1e4.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora32_embed_text_1024_cos_llr.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora32_short.sbat",
+      "workspace/mammo_sd/scripts/train_sdxl_lora_llr.sbat",
+      "workspace/mammo_sd/scripts/transfer_dataset.sbat",
+      "workspace/mammo_sd/scripts/tune_csaw_cls_baseline_dinov2_vitb.sbat",
+      "workspace/mammo_sd/scripts/tune_csaw_cls_baseline_effinet_b2.sbat",
+      "workspace/mammo_sd/scripts/tune_csaw_cls_baseline_effinet_b5.sbat",
+      "workspace/mammo_sd/scripts/tune_csaw_cls_baseline_r50.sbat",
+      "workspace/mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2.sbat",
+      "workspace/mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2_const.sbat",
+      "workspace/mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2_const_2.sbat",
+      "workspace/mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b5.sbat",
+      "workspace/mammo_sd/scripts/tune_embed_mv_cls_baseline_dinov2_vitb.sbat",
+      "workspace/mammo_sd/scripts/tune_embed_mv_cls_baseline_efficinet_b2.sbat",
+      "workspace/mammo_sd/scripts/tune_embed_mv_cls_baseline_efficinet_b5.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_dinov2_vitb.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b2.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b5.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b5_sgd.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_r50.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2_const.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2_const_2.sbat",
+      "workspace/mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b5.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_birads_mv_cls_baseline_efficinet_b2.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_birads_mv_cls_baseline_efficinet_b5.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_cancer_cls_baseline_dinov2_vitb.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_cancer_cls_baseline_effinet_b2.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_cancer_cls_baseline_effinet_b5.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_cancer_cls_baseline_r50.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b2.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b2_const.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b5.sbat",
+      "workspace/mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b5_const.sbat"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/project/mammo_sd/data",
+    "references": [
+      "workspace/mammo_sd/dataset/constants_val.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/project/mammo_sd/data/CSAW-CC-paired",
+    "references": [
+      "workspace/mammo_sd/prepare_csaw_dataset.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/project/mammo_sd/data/CSAW-CC-resized-1024/train",
+    "references": [
+      "workspace/mammo_sd/prepare_csaw_dataset.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/project/mammo_sd/data/rsna-breast-cancer-detection",
+    "references": [
+      "workspace/mammo_sd/prepare_rsna_dataset.py"
+    ],
+    "availability": "not verified; historical reference only"
+  },
+  {
+    "path_as_recorded": "~/project/mammo_sd/data/rsna-mammo-paired",
+    "references": [
+      "workspace/mammo_sd/prepare_rsna_dataset.py"
+    ],
+    "availability": "not verified; historical reference only"
+  }
+]

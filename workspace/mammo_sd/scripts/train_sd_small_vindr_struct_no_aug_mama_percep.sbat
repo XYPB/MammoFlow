@@ -1,0 +1,44 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=Vindr_SD_1.5_train_small_mama_percep
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=16
+#SBATCH --mem-per-cpu=6g
+#SBATCH --partition gpu
+#SBATCH --nodes 1
+#SBATCH --gpus a5000:2
+
+cd ~/project/mammo_sd
+module load miniconda
+conda activate clip
+git pull
+
+
+python train_sd.py \
+    --exp_name struct_screen_no_aug_mama_percep \
+    --devices 2 \
+    --vindr \
+    --accelerator gpu \
+    --strategy deepspeed_stage_2 \
+    --precision bf16-mixed \
+    --num_workers 6 \
+    --batch_size 4 \
+    --epochs 50 \
+    --image_size 512 \
+    --lr_scheduler cosine \
+    --lr 1e-4 \
+    --model_size small \
+    --grad_accum 4 \
+    --gradient_checkpointing \
+    --structural_cap \
+    --no_aug \
+    --screen_only \
+    --percep_loss_model mama_vit \
+    --perceptual_loss_weight 0.1

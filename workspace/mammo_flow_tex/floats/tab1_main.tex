@@ -1,0 +1,23 @@
+\begin{table}[!t]
+\centering
+\caption{\textbf{Image Generation Results.} We report the FID and FrD for image quality and the relative difference (\%) of mean EMD and JSD from the ground truth values to measure multiview correlation. * indicates the method requires a ground truth image as a reference. Best synthetic results are in bold.}
+\label{tab:main}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{0.95\textwidth}{!}
+{
+\begin{tabular}{lcccccccccccc}
+\toprule
+\multicolumn{1}{c}{\multirow{2}{*}{\textbf{Method}}} & \multicolumn{4}{c}{\textbf{CSAW}} & \multicolumn{4}{c}{\textbf{VinDr}} & \multicolumn{4}{c}{\textbf{RSNA}} \\ 
+\cmidrule(lr){2-5} \cmidrule(lr){6-9} \cmidrule(lr){10-13}
+ & FID & FrD & $\Delta$EMD & $\Delta$JSD & FID & FrD & $\Delta$EMD & $\Delta$JSD & FID & FrD & $\Delta$EMD & $\Delta$JSD \\ \midrule \midrule
+GT (Oracle) & 8.89 & 3.02 & - & - & 8.36 & 5.42 & - & - & 9.76 & 12.0 & - & - \\
+Rand. Shuff. & - & - & 72.14 & 123.54 & - & - & 61.35 & 83.95 & - & - & 64.92 & 83.91 \\ \midrule
+CA3D-Diff* & 63.3 & 8.72 & 14.12 & 16.89 & 70.5 & 6.72 & 173.83 & 498.86 & 64.5 & 8.73 & 37.20 & 90.98 \\ \midrule
+Mammo-RGB & 88.6 & 14.9 & 60.67 & 188.53 & 102.8 & 21.5 & 33.01 & 49.57 & 148.6 & 15.1 & 15.43 & \textbf{20.98} \\
+Vanilla (w/o $\mathcal{L}_{\text{EMD}})$ & 73.4 & 17.7 & 10.82 & 68.52 & 70.5 & 48.8 & 18.37 & 54.61 & 66.3 & 16.4 & 7.75 & 28.86 \\ 
+\Ours & \textbf{53.3} & \textbf{6.60} & \textbf{1.08} & \textbf{9.57} & \textbf{67.5} & \textbf{12.4} & \textbf{4.19} & \textbf{15.22} & \textbf{65.4} & \textbf{12.7} & \textbf{2.73} & 33.48 \\ \bottomrule
+
+\end{tabular}
+}
+
+\end{table}

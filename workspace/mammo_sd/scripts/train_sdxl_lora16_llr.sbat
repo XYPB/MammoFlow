@@ -1,0 +1,49 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=SDXL-LoRA-FT-CSAW-LLR-LoRA16
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem-per-cpu=40g
+#SBATCH --partition gpu_h200
+#SBATCH --nodes 1
+#SBATCH --gpus h200:1
+#SBATCH --output=logs/%x_%j.out
+
+cd ~/project/mammo_sd
+module load miniconda
+conda activate diffuser
+git pull
+
+export MODEL_NAME="stabilityai/stable-diffusion-xl-base-1.0"
+export VAE_NAME="madebyollin/sdxl-vae-fp16-fix"
+# export DATASET_NAME="lambdalabs/naruto-blip-captions"
+export DATASET_DIR="/home/yd344/project/mammo_sd/data/CSAW-CC-resized-1024"
+export CUDA_VISIBLE_DEVICES=0
+# export ACCELERATE_CONFIG_FILE="config/2gpu_config.yaml"
+export ACCELERATE_CONFIG_FILE="config/1gpu_config.yaml"
+
+accelerate launch --config_file $ACCELERATE_CONFIG_FILE train_sdxl_lora.py \
+  --pretrained_model_name_or_path=$MODEL_NAME \
+  --pretrained_vae_model_name_or_path=$VAE_NAME \
+  --train_data_dir=$DATASET_DIR \
+  --enable_xformers_memory_efficient_attention \
+  --resolution=512 --center_crop \
+  --train_batch_size=1 \
+  --gradient_accumulation_steps=4 --gradient_checkpointing \
+  --max_train_steps=20000 \
+  --checkpointing_steps=500 \
+  --learning_rate=1e-4 --lr_scheduler="constant" --lr_warmup_steps=0 \
+  --mixed_precision="fp16" \
+  --seed=42 \
+  --rank 16 \
+  --report_to="wandb" \
+  --validation_prompt="This is a high-resolution 2D full-field screening CC view mammogram of the right breast with no cancer." --validation_epochs 1 \
+  --checkpointing_steps=5000 \
+  --output_dir="sdxl-csaw-model-llr-lora16"

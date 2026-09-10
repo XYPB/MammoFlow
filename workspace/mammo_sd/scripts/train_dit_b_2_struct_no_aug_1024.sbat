@@ -1,0 +1,44 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=Embed_DiT_B/2_screen_no_aug_1024
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem-per-cpu=6g
+#SBATCH --partition gpu
+#SBATCH --nodes 1
+#SBATCH --gpus a5000:4
+
+cd ~/project/mammo_sd
+module load miniconda
+conda activate clip
+git pull
+
+python train_sd.py \
+    --exp_name DiT_B/2_screen_no_aug \
+    --embed \
+    --devices 4 \
+    --accelerator gpu \
+    --strategy deepspeed_stage_2 \
+    --precision bf16-mixed \
+    --num_workers 4 \
+    --batch_size 6 \
+    --epochs 20 \
+    --image_size 1024 \
+    --lr_scheduler cosine \
+    --lr 1e-4 \
+    --model_size medium \
+    --grad_accum 4 \
+    --gradient_checkpointing \
+    --dit \
+    --dit_model_type DiT-B/2 \
+    --structural_cap \
+    --screen_only \
+    --pred_density \
+    --no_aug 

@@ -1,0 +1,234 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=Tune-VinDr-CLS-Baseline-DiNOv2-ViTB-SGD
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem-per-cpu=10g
+#SBATCH --partition gpu
+#SBATCH --nodes 1
+#SBATCH --gpus rtx_5000_ada:1
+#SBATCH --output=logs/%x_%j.out
+
+set -x
+
+cd ~/project/mammo_sd
+module load miniconda
+conda init
+conda activate diffuser
+conda env list
+sleep 10
+conda activate diffuser
+conda env list
+git pull
+
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type weighted_ce \
+    --num_epochs 25 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_wce_sgd_tune1 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_wce_sgd_tune1
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type weighted_ce \
+    --num_epochs 25 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_wce_sgd_tune2 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_wce_sgd_tune2
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type weighted_ce \
+    --num_epochs 25 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_wce_sgd_tune3 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_wce_sgd_tune3
+
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type ce \
+    --num_epochs 25 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_ce__sgdtune4 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_ce__sgdtune4
+
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune5 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune5
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune6 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune6
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-2 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune7 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune7
+
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune8 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune8
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune9 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune9
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-2 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune10 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_foc_sgdal_tune10
+
+
+python train_classification.py \
+    --dataset_name vindr-mammo \
+    --pretrained \
+    --model_name dinov2_vitb14_reg \
+    --resolution 518 \
+    --loss_type asl_single \
+    --asl_gamma_neg 4.0 \
+    --asl_gamma_pos 1.0 \
+    --num_epochs 25 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --optimizer sgd \
+    --pred_mass \
+    --run_name vindr_cancer_cls_baseline_dinov2_vitb14_reg_asl_sgd_single_tune11 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 1 \
+    --output_dir ./runs/vindr_cancer_cls_baseline_dinov2_vitb14_reg_asl_sgd_single_tune11

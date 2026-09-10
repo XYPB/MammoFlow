@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\caption{\textbf{Ablation Study.} Performance of different multiview designs on CSAW. Best results are in bold; second best are underlined.}
+\label{tab:ablation}
+\setlength{\tabcolsep}{5.5pt}
+\resizebox{0.95\textwidth}{!}
+{
+\begin{tabular}{cccccccc}
+\toprule
+$\mathcal{L}_{\text{EMD}}$ & Temporal Loss Scheduler & Gaussian Smoothing & $\lambda$ & FID & FrD & $\Delta\text{EMD}$ & $\Delta\text{JSD}$ \\ \midrule\midrule
+- & - & - & - & 60.41 & 6.95 & 10.82 & 68.52 \\
+\checkmark & - & \checkmark & 0.10 & 64.71 & 14.26 & 18.39 & {\ul 15.06} \\
+\checkmark & cosine & - & 0.10 & 74.67 & 51.72 & 10.82 & 193.54 \\
+\checkmark & linear & \checkmark & 0.10 & {\ul 54.54} & \textbf{6.59} & 14.40 & 22.27 \\
+\checkmark & cosine & \checkmark & 1.00 & 83.42 & 7.22 & {\ul 10.62} & 104.66 \\
+\checkmark & cosine & \checkmark & 0.10 & \textbf{53.32} & {\ul 6.60} & \textbf{1.08} & \textbf{9.57} \\
+\checkmark & cosine & \checkmark & 0.01 & 66.93 & 12.52 & 24.80 & 358.77 \\ \bottomrule
+\end{tabular}
+}
+
+\end{table}

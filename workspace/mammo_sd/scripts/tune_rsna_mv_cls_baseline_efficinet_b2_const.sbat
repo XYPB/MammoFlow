@@ -1,0 +1,721 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=Tune-RSNA-MV-CLS-Baseline-Effinet-B2-Const-LR
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --account prio_dvornek
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem-per-cpu=10g
+#SBATCH --partition priority_gpu
+#SBATCH --nodes 1
+#SBATCH --gpus a5000:1
+#SBATCH --output=logs/%x_%j.out
+
+set -x
+
+cd ~/project/mammo_sd
+module load miniconda
+conda init
+conda activate diffuser
+conda env list
+sleep 10
+conda activate diffuser
+conda env list
+git pull
+
+
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-4 \
+#     --weight_decay 1e-2 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune1 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune1
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-2 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune2 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune2
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-2 \
+#     --weight_decay 1e-2 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune3 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune3
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-1 \
+#     --weight_decay 1e-2 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune4 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune4
+
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-4 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune5 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune5
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune6 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune6
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-2 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune7 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune7
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-1 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune8 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_tune8
+
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_synth_tune1 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_synth_tune1
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-rsna-better-contrast-emd-1e-1-cosine-cancer/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_synth_tune2 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_synth_tune2
+
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_synth_tune3 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 2 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_synth_tune3
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-rsna-better-contrast-emd-1e-1-cosine-cancer/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --scheduler none \
+#     --pred_mass \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_synth_tune4 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 2 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_const_lr_synth_tune4
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 5 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune10 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 2 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune10
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-rsna-better-contrast-emd-1e-1-cosine-cancer/inference_100_5k \
+#     --pretrained \
+#     --synth_data_pct 0.2 \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 5 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune11 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 2 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune11
+
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 5 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune12 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 2 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune12
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 10 \
+#     --random_translation 0.1 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune15 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 2 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune15
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-rsna-better-contrast-emd-1e-1-cosine-cancer/inference_100_5k \
+#     --synth_data_pct 0.2 \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 5 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune13 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 2 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune13
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 5 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune14 \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 4 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune14
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_5k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 5 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune12_5k \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 4 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune12_5k
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-rsna-better-contrast-emd-1e-1-cosine-cancer/inference_100_5k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 10 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune13_5k \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 4 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune13_5k
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-rsna-better-contrast-emd-1e-1-cosine-cancer/inference_100_5k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 10 \
+#     --random_translation 0.1 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune13_5k \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 4 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune16_5k
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_5k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 10 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune14_5k \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 4 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune14_5k
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_5k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 10 \
+#     --random_translation 0.1 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune15_5k \
+#     --contrast_enhance \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 4 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune15_5k
+
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_5k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 5 \
+#     --random_translation 0.05 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune14_5k \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 4 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune14_5k
+
+# python train_classification_mv.py \
+#     --dataset_name rsna-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_5k \
+#     --pretrained \
+#     --model_name efficientnet_b2 \
+#     --loss_type focal \
+#     --num_epochs 15 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --random_crop \
+#     --color_jitter \
+#     --random_rotation 5 \
+#     --random_translation 0.1 \
+#     --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune15_5k \
+#     --save_every_n_epochs 15 \
+#     --min_positive_per_batch 4 \
+#     --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune15_5k
+
+
+python train_classification_mv.py \
+    --dataset_name rsna-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-contrast-emd-1e-1-cosine-cancer/inference_100_1k \
+    --pretrained \
+    --model_name efficientnet_b2 \
+    --loss_type focal \
+    --num_epochs 20 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --color_jitter \
+    --random_rotation 5 \
+    --random_translation 0.05 \
+    --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune17 \
+    --contrast_enhance \
+    --save_every_n_epochs 20 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune17
+
+python train_classification_mv.py \
+    --dataset_name rsna-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-contrast-emd-1e-1-cosine-cancer/inference_100_5k \
+    --pretrained \
+    --model_name efficientnet_b2 \
+    --loss_type focal \
+    --num_epochs 20 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --color_jitter \
+    --random_rotation 5 \
+    --random_translation 0.05 \
+    --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune17_5k \
+    --contrast_enhance \
+    --save_every_n_epochs 20 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune17_5k
+
+python train_classification_mv.py \
+    --dataset_name rsna-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-contrast-emd-1e-1-cosine-cancer/inference_100_1k \
+    --pretrained \
+    --model_name efficientnet_b2 \
+    --loss_type focal \
+    --num_epochs 20 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --random_rotation 5 \
+    --random_translation 0.05 \
+    --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune18 \
+    --contrast_enhance \
+    --save_every_n_epochs 20 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune18
+
+python train_classification_mv.py \
+    --dataset_name rsna-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-contrast-emd-1e-1-cosine-cancer/inference_100_5k \
+    --pretrained \
+    --model_name efficientnet_b2 \
+    --loss_type focal \
+    --num_epochs 20 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --random_rotation 5 \
+    --random_translation 0.05 \
+    --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune18_5k \
+    --contrast_enhance \
+    --save_every_n_epochs 20 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune18_5k
+
+
+python train_classification_mv.py \
+    --dataset_name rsna-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-contrast-emd-1e-1-cosine-cancer/inference_100_1k \
+    --pretrained \
+    --model_name efficientnet_b2 \
+    --loss_type focal \
+    --num_epochs 20 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --scheduler none \
+    --pred_mass \
+    --random_crop \
+    --color_jitter \
+    --random_rotation 5 \
+    --random_translation 0.05 \
+    --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune19 \
+    --contrast_enhance \
+    --save_every_n_epochs 20 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune19
+
+python train_classification_mv.py \
+    --dataset_name rsna-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-contrast-emd-1e-1-cosine-cancer/inference_100_5k \
+    --pretrained \
+    --model_name efficientnet_b2 \
+    --loss_type focal \
+    --num_epochs 20 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --scheduler none \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --color_jitter \
+    --random_rotation 5 \
+    --random_translation 0.05 \
+    --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune19_5k \
+    --contrast_enhance \
+    --save_every_n_epochs 20 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune19_5k
+
+python train_classification_mv.py \
+    --dataset_name rsna-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-contrast-emd-1e-1-cosine-cancer/inference_100_1k \
+    --pretrained \
+    --model_name efficientnet_b2 \
+    --loss_type focal \
+    --num_epochs 20 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --scheduler none \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --random_rotation 5 \
+    --random_translation 0.05 \
+    --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune20 \
+    --contrast_enhance \
+    --save_every_n_epochs 20 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune20
+
+python train_classification_mv.py \
+    --dataset_name rsna-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-contrast-emd-1e-1-cosine-cancer/inference_100_5k \
+    --pretrained \
+    --model_name efficientnet_b2 \
+    --loss_type focal \
+    --num_epochs 20 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --scheduler none \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --random_rotation 5 \
+    --random_translation 0.05 \
+    --run_name rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune20_5k \
+    --contrast_enhance \
+    --save_every_n_epochs 20 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/rsna_mv_cls_baseline_efficientnet_b2_focal_lr_synth_tune20_5k

@@ -1,0 +1,144 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{montoya2024mam}
+Montoya-del Angel, R., Sam-Millan, K., Vilanova, J.C., Mart{\'\i}, R.: Mam-e:
+  Mammographic synthetic image generation with diffusion models. Sensors
+  \textbf{24}(7), ~2076 (2024)
+
+\bibitem{rsna-breast-cancer-detection}
+Carr, C., FelipeKitamura, MD, P., Partridge, G., inversion, Kalpathy-Cramer,
+  J., Mongan, J., Andriole, K., Lavender, Vazirabad, M., Riopel, M., Ball, R.,
+  Dane, S., Chen, Y.: Rsna screening mammography breast cancer detection.
+  \url{https://kaggle.com/competitions/rsna-breast-cancer-detection} (2022),
+  kaggle
+
+\bibitem{chang2025artificial}
+Chang, Y.W., Ryu, J.K., An, J.K., Choi, N., Park, Y.M., Ko, K.H., Han, K.:
+  Artificial intelligence for breast cancer screening in mammography
+  (ai-stream): preliminary analysis of a prospective multicenter cohort study.
+  Nature Communications  \textbf{16}(1), ~2248 (2025)
+
+\bibitem{du2025geometry}
+Du, Y., Chen, L., Dvornek, N.C.: Geometry-guided local alignment for multi-view
+  visual language pre-training in mammography. In: International Conference on
+  Medical Image Computing and Computer-Assisted Intervention. pp. 299--310.
+  Springer (2025)
+
+\bibitem{esser2024scaling}
+Esser, P., Kulal, S., Blattmann, A., Entezari, R., M{\"u}ller, J., Saini, H.,
+  Levi, Y., Lorenz, D., Sauer, A., Boesel, F., et~al.: Scaling rectified flow
+  transformers for high-resolution image synthesis. In: Forty-first
+  international conference on machine learning (2024)
+
+\bibitem{garrucho2023high}
+Garrucho, L., Kushibar, K., Osuala, R., Diaz, O., Catanese, A., Del~Riego, J.,
+  Bobowicz, M., Strand, F., Igual, L., Lekadir, K.: High-resolution synthesis
+  of high-density breast mammograms: Application to improved fairness in deep
+  learning based mass detection. Frontiers in oncology  \textbf{12},  1044496
+  (2023)
+
+\bibitem{garza2025mammorgb}
+Garza-Abdala, J.A., Fumagal-Gonz{\'a}lez, G.A., Avendano, D., Cardona, S.,
+  Hussain, S., de~Avila-Armenta, E., Toscano-Mart{\'\i}nez, J.H., Gurmendi,
+  D.S., Pedro-P{\'e}rez, A.A., Tamez-Pena, J.G.: Mammorgb: Dual-view mammogram
+  synthesis using denoising diffusion probabilistic models. arXiv preprint
+  arXiv:2511.22759  (2025)
+
+\bibitem{ghosh2024mammo}
+Ghosh, S., Poynton, C.B., Visweswaran, S., Batmanghelich, K.: Mammo-clip: A
+  vision language foundation model to enhance data efficiency and robustness in
+  mammography. In: International conference on medical image computing and
+  computer-assisted intervention. pp. 632--642. Springer (2024)
+
+\bibitem{heng2024survey}
+Heng, Y., Yinghua, M., Khan, F.G., Khan, A., Ali, F., AlZubi, A.A., Hui, Z.:
+  Survey: application and analysis of generative adversarial networks in
+  medical images. Artificial Intelligence Review  \textbf{58}(2), ~39 (2024)
+
+\bibitem{kingma2013auto}
+Kingma, D.P., Welling, M.: Auto-encoding variational bayes. arXiv preprint
+  arXiv:1312.6114  (2013)
+
+\bibitem{konz2026frd}
+Konz, N., Osuala, R., Verma, P., Chen, Y., Gu, H., Dong, H., Chen, Y.,
+  Marshall, A., Garrucho, L., Kushibar, K., Lang, D.M., Kim, G.S., Grimm, L.J.,
+  Lewin, J.M., Duncan, J.S., Schnabel, J.A., Diaz, O., Lekadir, K., Mazurowski,
+  M.A.: Fr\'{e}chet radiomic distance (frd): A versatile metric for comparing
+  medical imaging datasets. Medical Image Analysis  \textbf{110},  103943
+  (2026). \doi{10.1016/j.media.2026.103943},
+  \url{https://www.sciencedirect.com/science/article/pii/S1361841526000125}
+
+\bibitem{li2025bidirectional}
+Li, X., Yang, K., Li, Q., Wang, Z.: Bidirectional mammogram view translation
+  with column-aware and implicit 3d conditional diffusion. arXiv preprint
+  arXiv:2510.04947  (2025)
+
+\bibitem{lipman2022flow}
+Lipman, Y., Chen, R.T., Ben-Hamu, H., Nickel, M., Le, M.: Flow matching for
+  generative modeling. arXiv preprint arXiv:2210.02747  (2022)
+
+\bibitem{liu2022flow}
+Liu, X., Gong, C., Liu, Q.: Flow straight and fast: Learning to generate and
+  transfer data with rectified flow. arXiv preprint arXiv:2209.03003  (2022)
+
+\bibitem{nguyen2023vindr}
+Nguyen, H.T., Nguyen, H.Q., Pham, H.H., Lam, K., Le, L.T., Dao, M., Vu, V.:
+  Vindr-mammo: A large-scale benchmark dataset for computer-aided diagnosis in
+  full-field digital mammography. Scientific Data  \textbf{10}(1), ~277 (2023)
+
+\bibitem{petrini2022breast}
+Petrini, D.G., Shimizu, C., Roela, R.A., Valente, G.V., Folgueira, M.A.A.K.,
+  Kim, H.Y.: Breast cancer diagnosis in two-view mammography using end-to-end
+  trained efficientnet-based convolutional network. Ieee access  \textbf{10},
+  77723--77731 (2022)
+
+\bibitem{Seitzer2020FID}
+Seitzer, M.: {pytorch-fid: FID Score for PyTorch}.
+  \url{https://github.com/mseitzer/pytorch-fid} (August 2020), version 0.3.0
+
+\bibitem{sorkhei2021csaw}
+Sorkhei, M., Liu, Y., Azizpour, H., Azavedo, E., Dembrower, K., Ntoula, D.,
+  Zouzos, A., Strand, F., Smith, K.: Csaw-m: An ordinal classification dataset
+  for benchmarking mammographic masking of cancer. arXiv preprint
+  arXiv:2112.01330  (2021)
+
+\bibitem{Strand2022CSAW-CC}
+Strand, F.: {CSAW-CC (mammography) – a dataset for AI research to improve
+  screening, diagnostics and prognostics of breast cancer} (2022).
+  \doi{10.5878/45vm-t798}, \url{https://doi.org/10.5878/45vm-t798}
+
+\bibitem{sung2021global}
+Sung, H., Ferlay, J., Siegel, R.L., Laversanne, M., Soerjomataram, I., Jemal,
+  A., Bray, F.: Global cancer statistics 2020: Globocan estimates of incidence
+  and mortality worldwide for 36 cancers in 185 countries. CA: a cancer journal
+  for clinicians  \textbf{71}(3),  209--249 (2021)
+
+\bibitem{sweeney2018review}
+Sweeney, R.J.I., Lewis, S.J., Hogg, P., McEntee, M.F.: A review of mammographic
+  positioning image quality criteria for the craniocaudal projection. The
+  British journal of radiology  \textbf{91}(1082),  20170611 (2018)
+
+\bibitem{tan2019efficientnet}
+Tan, M., Le, Q.: Efficientnet: Rethinking model scaling for convolutional
+  neural networks. In: International conference on machine learning. pp.
+  6105--6114. PMLR (2019)
+
+\bibitem{walsh2022comparison}
+Walsh, R., Tardy, M.: A comparison of techniques for class imbalance in deep
+  learning classification of breast cancer. Diagnostics  \textbf{13}(1), ~67
+  (2022)
+
+\bibitem{wang2023dual}
+Wang, Z., Xian, J., Liu, K., Li, X., Li, Q., Yang, X.: Dual-view correlation
+  hybrid attention network for robust holistic mammogram classification. arXiv
+  preprint arXiv:2306.10676  (2023)
+
+\bibitem{yamazaki2022two}
+Yamazaki, A., Ishida, T.: Two-view mammogram synthesis from single-view data
+  using generative adversarial networks. Applied Sciences  \textbf{12}(23),
+  12206 (2022)
+
+\end{thebibliography}

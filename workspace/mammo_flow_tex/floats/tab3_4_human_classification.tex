@@ -1,0 +1,42 @@
+\begin{table}[t]
+  \centering
+  \begin{minipage}[t]{0.58\textwidth}
+    \centering
+    \caption{\textbf{Cancer Classification.} 
+    We add different amounts of synthetic cancer images for training breast cancer classification and  report AUC-ROC on the original test set. Best results are in bold.
+    }
+    \label{tab:classification}
+    \setlength{\tabcolsep}{8pt}
+    \resizebox{\linewidth}{!}
+    {
+    \begin{tabular}{cccc}
+    \toprule
+    \textbf{Training Data} & \textbf{CSAW} & \textbf{VinDr} & \textbf{RSNA} \\ \midrule\midrule
+    Real & .7452 & .7775 & .7676 \\
+    Real + 1k Synth. & .7899 & .8055 & .7711 \\
+    Real + 5k Synth. & \textbf{.7904} & \textbf{.8196} & \textbf{.7822} \\ \bottomrule
+    \end{tabular}
+    }
+  \end{minipage}
+  \hfill
+  \begin{minipage}[t]{0.40\textwidth}
+    \centering
+    \caption{\textbf{Reader Study.} 
+    We report ratio (mean $\pm$ standard deviation) of identifying the multiview mammograms as real and paired.
+    }
+    \label{tab:human_eval}
+    \setlength{\tabcolsep}{3pt}
+    \resizebox{\linewidth}{!}
+    {
+    \begin{tabular}{lcc}
+    \toprule
+    \multicolumn{1}{c}{\textbf{Method}} & \textbf{Authenticity} & \textbf{Pairing} \\ \midrule\midrule
+    GT & 97.5\ci{2.5} & 100.0\ci{0.0} \\ \midrule
+    CA3D-Diff & 2.5\ci{2.5} & 82.5\ci{2.5} \\
+    Mammo-RGB & 0.0\ci{0.0} & 95.0\ci{5.0} \\
+    \Ours & \textbf{37.5}\ci{12.5} & \textbf{97.5}\ci{2.5} \\ \bottomrule
+    \end{tabular}
+    }
+  \end{minipage}
+\end{table}
+

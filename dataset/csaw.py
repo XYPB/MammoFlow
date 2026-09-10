@@ -25,7 +25,7 @@ class CSAW(torch.utils.data.Dataset):
     stored in JSONL format. Each entry contains a file_name and text prompt.
     
     Example metadata entry:
-    {"file_name": "00002_20990909_L_CC_1_resized.png", 
+    {"file_name": "REDACTED_SAMPLE_L_CC_1_resized.png",
      "text": "This is a high-resolution 2D full-field screening CC view mammogram 
               of the left breast with no visible cancer."}
     
@@ -180,7 +180,7 @@ class CSAW(torch.utils.data.Dataset):
         patient_id, laterality, view, and cancer label.
         
         Expected file_name format: {patient_id}_{date}_{laterality}_{view}_{num}_resized.png
-        Example: 00002_20990909_L_CC_1_resized.png
+        Example: REDACTED_SAMPLE_L_CC_1_resized.png
         """
         data = []
         with open(metadata_path, 'r') as f:

@@ -1,0 +1,121 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=Tune-RSNA-CLS-Baseline-R50
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem-per-cpu=10g
+#SBATCH --partition gpu
+#SBATCH --nodes 1
+#SBATCH --gpus rtx_5000_ada:1
+#SBATCH --output=logs/%x_%j.out
+
+set -x
+
+cd ~/project/mammo_sd
+module load miniconda
+conda init
+conda activate diffuser
+git pull
+
+conda env list
+
+python train_classification.py \
+    --dataset_name rsna-mammo \
+    --pretrained \
+    --model_name resnet50 \
+    --loss_type weighted_ce \
+    --num_epochs 50 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --run_name rsna_cls_baseline_resnet50_wce_tune1 \
+    --contrast_enhance \
+    --save_every_n_epochs 25 \
+    --output_dir ./runs/rsna_cls_baseline_resnet50_wce_tune1
+
+python train_classification.py \
+    --dataset_name rsna-mammo \
+    --pretrained \
+    --model_name resnet50 \
+    --loss_type weighted_ce \
+    --num_epochs 50 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --run_name rsna_cls_baseline_resnet50_wce_tune2 \
+    --contrast_enhance \
+    --save_every_n_epochs 25 \
+    --output_dir ./runs/rsna_cls_baseline_resnet50_wce_tune2
+
+python train_classification.py \
+    --dataset_name rsna-mammo \
+    --pretrained \
+    --model_name resnet50 \
+    --loss_type weighted_ce \
+    --num_epochs 50 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --run_name rsna_cls_baseline_resnet50_wce_tune3 \
+    --contrast_enhance \
+    --save_every_n_epochs 25 \
+    --output_dir ./runs/rsna_cls_baseline_resnet50_wce_tune3
+
+
+python train_classification.py \
+    --dataset_name rsna-mammo \
+    --pretrained \
+    --model_name resnet50 \
+    --loss_type ce \
+    --num_epochs 50 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --run_name rsna_cls_baseline_resnet50_ce_tune4 \
+    --contrast_enhance \
+    --save_every_n_epochs 25 \
+    --output_dir ./runs/rsna_cls_baseline_resnet50_ce_tune4
+
+
+python train_classification.py \
+    --dataset_name rsna-mammo \
+    --pretrained \
+    --model_name resnet50 \
+    --loss_type focal \
+    --num_epochs 50 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --run_name rsna_cls_baseline_resnet50_focal_tune5 \
+    --contrast_enhance \
+    --save_every_n_epochs 25 \
+    --output_dir ./runs/rsna_cls_baseline_resnet50_focal_tune5
+
+python train_classification.py \
+    --dataset_name rsna-mammo \
+    --pretrained \
+    --model_name resnet50 \
+    --loss_type asl_single \
+    --asl_gamma_neg 4.0 \
+    --asl_gamma_pos 1.0 \
+    --num_epochs 50 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-2 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --run_name rsna_cls_baseline_resnet50_asl_single_tune5 \
+    --contrast_enhance \
+    --save_every_n_epochs 25 \
+    --output_dir ./runs/rsna_cls_baseline_resnet50_asl_single_tune5

@@ -1,5 +1,9 @@
 # MammoFlow
 
+To continue this workspace on another device, start with the
+[workspace handoff](docs/workspace-sync.md). It records the exported research
+context, setup, historical evidence, omissions, and pending work as of 2026-09-10.
+
 [![arXiv:2606.28537](https://img.shields.io/badge/arXiv-2606.28537-B31B1B.svg)](https://arxiv.org/abs/2606.28537)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 

@@ -1,0 +1,45 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=Embed_SD_1.5_train_small_mask_biomed
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=16
+#SBATCH --mem-per-cpu=6g
+#SBATCH --partition gpu
+#SBATCH --nodes 1
+#SBATCH --gpus a5000:2
+
+cd ~/project/mammo_sd
+module load miniconda
+conda activate clip
+git pull
+
+
+python train_sd.py \
+    --exp_name struct_screen_no_aug_mask_biomed \
+    --devices 2 \
+    --embed \
+    --accelerator gpu \
+    --strategy deepspeed_stage_2 \
+    --precision bf16-mixed \
+    --num_workers 6 \
+    --batch_size 4 \
+    --epochs 20 \
+    --image_size 512 \
+    --lr_scheduler cosine \
+    --lr 1e-4 \
+    --model_size small \
+    --grad_accum 16 \
+    --gradient_checkpointing \
+    --structural_cap \
+    --no_aug \
+    --screen_only \
+    --mask_conditioning \
+    --biomed_clip \
+    --resume ./logs/ckpts/SD1.5_FromScratch/2025_04_25_21_42_31_SD1.5_From_Scratch_small_struct_screen_no_aug_mask_biomed/last.ckpt \

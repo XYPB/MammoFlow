@@ -1,0 +1,67 @@
+% MICCAI 2026 camera-ready manuscript using Springer's LNCS template.
+% Original file: samplepaper.tex, a sample chapter demonstrating the LLNCS macro package for Springer Computer Science proceedings; Version 2.24 of 2024/01/29
+
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\RequirePackage{amsmath}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{multirow}
+\usepackage[utf8]{inputenc}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{xspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage[normalem]{ulem}
+\useunder{\uline}{\ul}{}
+\usepackage{pifont}
+\def\eg{\emph{e}.\emph{g}.}
+
+\usepackage[capitalize]{cleveref}
+\crefname{section}{Sec.}{Secs.}
+\Crefname{section}{Section}{Sections}
+\Crefname{table}{Table}{Tables}
+\crefname{table}{Tab.}{Tabs.}
+
+\newcommand{\ci}[1]{\footnotesize{~($\pm #1$)}}
+\newcommand{\Ours}{MammoFlow}
+
+\begin{document}
+
+\title{MammoFlow: Multiview Mammogram Synthesis with Anatomically Consistent Flow Matching}
+\titlerunning{MammoFlow}
+
+\author{
+    Yuexi Du\inst{1} \and %index{Du, Yuexi}
+Leya Barrientos\inst{2} \and %index{Barrientos, Leya}
+Laura Sheiman\inst{2} \and %index{Sheiman, Laura}
+John Lewin\inst{2} \and \\ %index{Lewin, John}
+Hemant Tagare\inst{1,2} \and %index{Tagare, Hemant}
+Nicha C. Dvornek \inst{1,2} %index{Dvornek, Nicha C.}
+}
+
+\authorrunning{Y. Du et al.}
+
+\institute{Department of Biomedical Engineering, Yale University,
+\and
+Department of Radiology \& Biomedical Imaging, Yale University,
+\\
+\email{\{yuexi.du, nicha.chitphakdithai\}@yale.edu}}
+
+\maketitle
+
+\input{parts/0_abstract}
+
+\input{parts/1_intro}
+
+\input{parts/2_method}
+
+\input{parts/3_experiment}
+
+\input{parts/4_conclusion}
+
+\bibliographystyle{splncs04}
+\bibliography{ref}
+\setcounter{tocdepth}{1}
+\end{document}

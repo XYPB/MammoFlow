@@ -1,0 +1,297 @@
+#!/bin/bash
+
+#SBATCH --job-name=bash
+#SBATCH --comment=Tune-VinDr-MV-CLS-Baseline-Effinet-B5-Const-LR
+#SBATCH --time=2-00:00:00
+#SBATCH --mail-type=FAIL
+#SBATCH --mail-type=END
+#SBATCH --mail-type=BEGIN
+#SBATCH --mail-user=yuexi.du@yale.edu
+
+#SBATCH --account prio_dvornek
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem-per-cpu=10g
+#SBATCH --partition priority_gpu
+#SBATCH --nodes 1
+#SBATCH --gpus a5000:1
+#SBATCH --output=logs/%x_%j.out
+
+set -x
+
+cd ~/project/mammo_sd
+module load miniconda
+conda init
+conda activate diffuser
+conda env list
+sleep 10
+conda activate diffuser
+conda env list
+git pull
+
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-4 \
+#     --weight_decay 1e-2 \
+#     --scheduler none \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune1 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune1
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-2 \
+#     --scheduler none \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune2 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune2
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-2 \
+#     --weight_decay 1e-2 \
+#     --scheduler none \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune3 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune3
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-1 \
+#     --weight_decay 1e-2 \
+#     --scheduler none \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune4 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune4
+
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-4 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune5 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune5
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune6 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune6
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-2 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune7 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune7
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-1 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune8 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_tune8
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune1 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 1 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune1
+
+# python train_classification_mv.py \
+#     --dataset_name vindr-mammo:synthetic \
+#     --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+#     --pretrained \
+#     --model_name efficientnet_b5 \
+#     --loss_type focal \
+#     --num_epochs 25 \
+#     --learning_rate 1e-3 \
+#     --weight_decay 1e-1 \
+#     --train_batch_size 32 \
+#     --use_wandb \
+#     --pred_mass \
+#     --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune2 \
+#     --save_every_n_epochs 25 \
+#     --min_positive_per_batch 2 \
+#     --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune2
+
+
+python train_classification_mv.py \
+    --dataset_name vindr-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+    --pretrained \
+    --model_name efficientnet_b5 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --color_jitter \
+    --random_rotation 5 \
+    --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune3 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 4 \
+    --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune3
+
+python train_classification_mv.py \
+    --dataset_name vindr-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_1k \
+    --pretrained \
+    --model_name efficientnet_b5 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --color_jitter \
+    --random_rotation 5 \
+    --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune4 \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune4
+
+
+python train_classification_mv.py \
+    --dataset_name vindr-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_5k \
+    --pretrained \
+    --model_name efficientnet_b5 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --color_jitter \
+    --random_rotation 5 \
+    --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune1_5k \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 4 \
+    --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune1_5k
+
+python train_classification_mv.py \
+    --dataset_name vindr-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_5k \
+    --pretrained \
+    --model_name efficientnet_b5 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --random_crop \
+    --color_jitter \
+    --random_rotation 5 \
+    --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune2_5k \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune2_5k
+
+python train_classification_mv.py \
+    --dataset_name vindr-mammo:synthetic \
+    --synthetic_data_dir runs/sd35-mv-sbs-fft-csaw-rsna-vindr-better-40k-fixed-emd-1e-1-cosine-cancer-fix/inference_100_5k \
+    --pretrained \
+    --model_name efficientnet_b5 \
+    --loss_type focal \
+    --num_epochs 25 \
+    --learning_rate 1e-3 \
+    --weight_decay 1e-1 \
+    --train_batch_size 32 \
+    --use_wandb \
+    --pred_mass \
+    --run_name vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune3_5k \
+    --save_every_n_epochs 25 \
+    --min_positive_per_batch 2 \
+    --output_dir ./runs/vindr_cancer_mv_cls_baseline_efficientnet_b5_focal_const_lr_synth_tune3_5k

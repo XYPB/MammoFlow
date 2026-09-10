@@ -1,0 +1,10 @@
+\section{Discussion and Conclusion}
+
+We presented \Ours, a multiview mammogram synthesis framework leveraging a flow-matching model and implicit 3D tissue guidance. By embedding an EMD-driven alignment module, our method minimizes cross-view spatial divergence, generating anatomically consistent pairs that significantly improve downstream classification.
+
+Limitations include increased training GPU memory ($\sim20\%$) due to pixel-space constraints requiring VAE backpropagation.
+Furthermore, our 2D affine alignment approximates complex 3D compressions, and classical pectoral masking struggles with very dense anatomies. Future work will optimize computational efficiency and model fully non-rigid 3D deformations across views.
+
+\noindent\textbf{Acknowledgments} This work was supported by NIH grant R21EB032950.
+
+\noindent\textbf{Disclosure of Interests} The authors have no competing interests in this work and other related research.

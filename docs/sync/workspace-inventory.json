@@ -1,0 +1,4067 @@
+[
+  {
+    "source": "ChangeAfterReview-3745.txt",
+    "bytes": 3241,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/ChangeAfterReview-3745.txt",
+    "exported_bytes": 3241
+  },
+  {
+    "source": "LicenseToPublish-MICCAI2026MainConference.docx",
+    "bytes": 59712,
+    "git_state": "outside-repository/untracked",
+    "disposition": "omitted",
+    "reason": "license/signature or submission archive containing license; transfer privately if required"
+  },
+  {
+    "source": "LicenseToPublish-MICCAI2026MainConference.pdf",
+    "bytes": 330071,
+    "git_state": "outside-repository/untracked",
+    "disposition": "omitted",
+    "reason": "license/signature or submission archive containing license; transfer privately if required"
+  },
+  {
+    "source": "MICCAI2026-3745.zip",
+    "bytes": 2805730,
+    "git_state": "outside-repository/untracked",
+    "disposition": "omitted",
+    "reason": "license/signature or submission archive containing license; transfer privately if required"
+  },
+  {
+    "source": "MICCAI_26_MV_Mammo_Gen.pdf",
+    "bytes": 1511814,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI_26_MV_Mammo_Gen.pdf",
+    "exported_bytes": 1511814,
+    "source_sha256": "95e497ee428edd28ef14f054e032839816a8dfb9e99cca6d1cf92978ec507af8",
+    "export_sha256": "95e497ee428edd28ef14f054e032839816a8dfb9e99cca6d1cf92978ec507af8"
+  },
+  {
+    "source": "Paper-3745.pdf",
+    "bytes": 1533664,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/Paper-3745.pdf",
+    "exported_bytes": 1533664,
+    "source_sha256": "67f01ca6ea7a94019f8b4914872135ec84710f312f018fee8eb040c6d1df907a",
+    "export_sha256": "67f01ca6ea7a94019f8b4914872135ec84710f312f018fee8eb040c6d1df907a"
+  },
+  {
+    "source": "TODO.md",
+    "bytes": 11771,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/TODO.md",
+    "exported_bytes": 11771
+  },
+  {
+    "source": "MICCAI2026-3745/ChangeAfterReview-3745.txt",
+    "bytes": 3241,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/ChangeAfterReview-3745.txt",
+    "exported_bytes": 3241
+  },
+  {
+    "source": "MICCAI2026-3745/LicenseToPublish-3745.pdf",
+    "bytes": 373705,
+    "git_state": "outside-repository/untracked",
+    "disposition": "omitted",
+    "reason": "license/signature or submission archive containing license; transfer privately if required"
+  },
+  {
+    "source": "MICCAI2026-3745/Paper-3745.pdf",
+    "bytes": 1533664,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/Paper-3745.pdf",
+    "exported_bytes": 1533664,
+    "source_sha256": "67f01ca6ea7a94019f8b4914872135ec84710f312f018fee8eb040c6d1df907a",
+    "export_sha256": "67f01ca6ea7a94019f8b4914872135ec84710f312f018fee8eb040c6d1df907a"
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/llncs.cls",
+    "bytes": 43402,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/llncs.cls",
+    "exported_bytes": 43402
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/main.tex",
+    "bytes": 1772,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/main.tex",
+    "exported_bytes": 1772
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/ref.bib",
+    "bytes": 11292,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/ref.bib",
+    "exported_bytes": 11292
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/splncs04.bst",
+    "bytes": 32146,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/splncs04.bst",
+    "exported_bytes": 32146
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/figs/method.pdf",
+    "bytes": 256268,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/figs/method.pdf",
+    "exported_bytes": 256268,
+    "source_sha256": "5083c9a8f96be2a263b3f144142409a86a5a0581d8c15c21037c4ea93a1071df",
+    "export_sha256": "5083c9a8f96be2a263b3f144142409a86a5a0581d8c15c21037c4ea93a1071df"
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/figs/teaser.pdf",
+    "bytes": 602037,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/figs/teaser.pdf",
+    "exported_bytes": 602037,
+    "source_sha256": "83717a19c689b0d339319121dd53cdebb243f13efba80ef4af38909eb6e7a00c",
+    "export_sha256": "83717a19c689b0d339319121dd53cdebb243f13efba80ef4af38909eb6e7a00c"
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/figs/visualization.pdf",
+    "bytes": 333735,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/figs/visualization.pdf",
+    "exported_bytes": 333735,
+    "source_sha256": "40be916e4f6ddd8f0a8720af9e150d125d17e9d6c5ac47d693e67663e2500195",
+    "export_sha256": "40be916e4f6ddd8f0a8720af9e150d125d17e9d6c5ac47d693e67663e2500195"
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/floats/fig1_teaser.tex",
+    "bytes": 387,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/floats/fig1_teaser.tex",
+    "exported_bytes": 387
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/floats/fig2_method.tex",
+    "bytes": 575,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/floats/fig2_method.tex",
+    "exported_bytes": 575
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/floats/fig3_visualization.tex",
+    "bytes": 573,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/floats/fig3_visualization.tex",
+    "exported_bytes": 573
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/floats/tab1_main.tex",
+    "bytes": 1603,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/floats/tab1_main.tex",
+    "exported_bytes": 1603
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/floats/tab2_ablation.tex",
+    "bytes": 1030,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/floats/tab2_ablation.tex",
+    "exported_bytes": 1030
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/floats/tab3_4_human_classification.tex",
+    "bytes": 1474,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/floats/tab3_4_human_classification.tex",
+    "exported_bytes": 1474
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/parts/0_abstract.tex",
+    "bytes": 1495,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/parts/0_abstract.tex",
+    "exported_bytes": 1495
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/parts/1_intro.tex",
+    "bytes": 3412,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/parts/1_intro.tex",
+    "exported_bytes": 3412
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/parts/2_method.tex",
+    "bytes": 8111,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/parts/2_method.tex",
+    "exported_bytes": 8111
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/parts/3_experiment.tex",
+    "bytes": 7004,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/parts/3_experiment.tex",
+    "exported_bytes": 7004
+  },
+  {
+    "source": "MICCAI2026-3745/LatexSource-3745/parts/4_conclusion.tex",
+    "bytes": 941,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/MICCAI2026-3745/LatexSource-3745/parts/4_conclusion.tex",
+    "exported_bytes": 941
+  },
+  {
+    "source": "MammoFlow/.gitignore",
+    "bytes": 207,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": ".gitignore",
+    "exported_bytes": 207
+  },
+  {
+    "source": "MammoFlow/CITATION.cff",
+    "bytes": 324,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "CITATION.cff",
+    "exported_bytes": 324
+  },
+  {
+    "source": "MammoFlow/LICENSE",
+    "bytes": 1074,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "LICENSE",
+    "exported_bytes": 1074
+  },
+  {
+    "source": "MammoFlow/README.md",
+    "bytes": 6749,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "README.md",
+    "exported_bytes": 6972
+  },
+  {
+    "source": "MammoFlow/compute_alignment_score.py",
+    "bytes": 17090,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "compute_alignment_score.py",
+    "exported_bytes": 17090
+  },
+  {
+    "source": "MammoFlow/cut_mammo.py",
+    "bytes": 2100,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "cut_mammo.py",
+    "exported_bytes": 2100
+  },
+  {
+    "source": "MammoFlow/environment.yml",
+    "bytes": 444,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "environment.yml",
+    "exported_bytes": 444
+  },
+  {
+    "source": "MammoFlow/extract_denoised_steps.py",
+    "bytes": 10575,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "extract_denoised_steps.py",
+    "exported_bytes": 10577
+  },
+  {
+    "source": "MammoFlow/inference_sd35_lora.py",
+    "bytes": 28497,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "inference_sd35_lora.py",
+    "exported_bytes": 28497
+  },
+  {
+    "source": "MammoFlow/prepare_csaw_dataset.py",
+    "bytes": 3830,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "prepare_csaw_dataset.py",
+    "exported_bytes": 3830
+  },
+  {
+    "source": "MammoFlow/prepare_rsna_dataset.py",
+    "bytes": 3376,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "prepare_rsna_dataset.py",
+    "exported_bytes": 3376
+  },
+  {
+    "source": "MammoFlow/prepare_vindr_dataset.py",
+    "bytes": 3517,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "prepare_vindr_dataset.py",
+    "exported_bytes": 3517
+  },
+  {
+    "source": "MammoFlow/requirements.txt",
+    "bytes": 377,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "requirements.txt",
+    "exported_bytes": 377
+  },
+  {
+    "source": "MammoFlow/train_classification.py",
+    "bytes": 66637,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "train_classification.py",
+    "exported_bytes": 66637
+  },
+  {
+    "source": "MammoFlow/train_classification_mv.py",
+    "bytes": 69018,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "train_classification_mv.py",
+    "exported_bytes": 69018
+  },
+  {
+    "source": "MammoFlow/train_sd35_lora_mv.py",
+    "bytes": 103410,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "train_sd35_lora_mv.py",
+    "exported_bytes": 103410
+  },
+  {
+    "source": "MammoFlow/transform_dataset_structure.py",
+    "bytes": 1992,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "transform_dataset_structure.py",
+    "exported_bytes": 1992
+  },
+  {
+    "source": "MammoFlow/__pycache__/compute_alignment_score.cpython-312.pyc",
+    "bytes": 22078,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/cut_mammo.cpython-312.pyc",
+    "bytes": 3046,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/extract_denoised_steps.cpython-312.pyc",
+    "bytes": 11723,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/inference_sd35_lora.cpython-312.pyc",
+    "bytes": 27525,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/prepare_csaw_dataset.cpython-312.pyc",
+    "bytes": 6120,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/prepare_rsna_dataset.cpython-312.pyc",
+    "bytes": 5337,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/prepare_vindr_dataset.cpython-312.pyc",
+    "bytes": 5477,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/train_classification.cpython-312.pyc",
+    "bytes": 57472,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/train_classification_mv.cpython-312.pyc",
+    "bytes": 61575,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/train_sd35_lora_mv.cpython-312.pyc",
+    "bytes": 84677,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/__pycache__/transform_dataset_structure.cpython-312.pyc",
+    "bytes": 3249,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/config/1gpu_no_ds_config.yaml",
+    "bytes": 340,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "config/1gpu_no_ds_config.yaml",
+    "exported_bytes": 340
+  },
+  {
+    "source": "MammoFlow/dataset/__init__.py",
+    "bytes": 0,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/__init__.py",
+    "exported_bytes": 0
+  },
+  {
+    "source": "MammoFlow/dataset/argo_translator.py",
+    "bytes": 2449,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/argo_translator.py",
+    "exported_bytes": 2449
+  },
+  {
+    "source": "MammoFlow/dataset/concat_dataset.py",
+    "bytes": 1019,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/concat_dataset.py",
+    "exported_bytes": 1019
+  },
+  {
+    "source": "MammoFlow/dataset/constants_val.py",
+    "bytes": 23748,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/constants_val.py",
+    "exported_bytes": 23748
+  },
+  {
+    "source": "MammoFlow/dataset/csaw.py",
+    "bytes": 15848,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/csaw.py",
+    "exported_bytes": 15849
+  },
+  {
+    "source": "MammoFlow/dataset/embed.py",
+    "bytes": 12440,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/embed.py",
+    "exported_bytes": 12440
+  },
+  {
+    "source": "MammoFlow/dataset/rsna_mammo.py",
+    "bytes": 13426,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/rsna_mammo.py",
+    "exported_bytes": 13426
+  },
+  {
+    "source": "MammoFlow/dataset/synthetic_data.py",
+    "bytes": 8404,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/synthetic_data.py",
+    "exported_bytes": 8404
+  },
+  {
+    "source": "MammoFlow/dataset/transforms.py",
+    "bytes": 24497,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/transforms.py",
+    "exported_bytes": 24497
+  },
+  {
+    "source": "MammoFlow/dataset/utils.py",
+    "bytes": 8623,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/utils.py",
+    "exported_bytes": 8623
+  },
+  {
+    "source": "MammoFlow/dataset/vindr.py",
+    "bytes": 20814,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "dataset/vindr.py",
+    "exported_bytes": 20814
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/__init__.cpython-310.pyc",
+    "bytes": 152,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/__init__.cpython-312.pyc",
+    "bytes": 118,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/argo_translator.cpython-310.pyc",
+    "bytes": 2687,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/argo_translator.cpython-312.pyc",
+    "bytes": 4220,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/concat_dataset.cpython-310.pyc",
+    "bytes": 1351,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/concat_dataset.cpython-312.pyc",
+    "bytes": 1898,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/constants_val.cpython-310.pyc",
+    "bytes": 18589,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/constants_val.cpython-312.pyc",
+    "bytes": 20547,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/csaw.cpython-310.pyc",
+    "bytes": 9647,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/csaw.cpython-312.pyc",
+    "bytes": 16306,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/embed.cpython-310.pyc",
+    "bytes": 8017,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/embed.cpython-312.pyc",
+    "bytes": 15063,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/rsna_mammo.cpython-310.pyc",
+    "bytes": 7862,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/rsna_mammo.cpython-312.pyc",
+    "bytes": 14519,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/synthetic_data.cpython-312.pyc",
+    "bytes": 11608,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/transforms.cpython-310.pyc",
+    "bytes": 18902,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/transforms.cpython-312.pyc",
+    "bytes": 33998,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/utils.cpython-310.pyc",
+    "bytes": 6223,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/utils.cpython-312.pyc",
+    "bytes": 10571,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/vindr.cpython-310.pyc",
+    "bytes": 11522,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/dataset/__pycache__/vindr.cpython-312.pyc",
+    "bytes": 21708,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__init__.py",
+    "bytes": 0,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/__init__.py",
+    "exported_bytes": 0
+  },
+  {
+    "source": "MammoFlow/models/align_pectoral_line.py",
+    "bytes": 25255,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/align_pectoral_line.py",
+    "exported_bytes": 25255
+  },
+  {
+    "source": "MammoFlow/models/align_utils.py",
+    "bytes": 6570,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/align_utils.py",
+    "exported_bytes": 6570
+  },
+  {
+    "source": "MammoFlow/models/asl.py",
+    "bytes": 6824,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/asl.py",
+    "exported_bytes": 6824
+  },
+  {
+    "source": "MammoFlow/models/balanced_sampler.py",
+    "bytes": 16384,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/balanced_sampler.py",
+    "exported_bytes": 16384
+  },
+  {
+    "source": "MammoFlow/models/biomedclip_bert.py",
+    "bytes": 1287,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/biomedclip_bert.py",
+    "exported_bytes": 1287
+  },
+  {
+    "source": "MammoFlow/models/differentiable_affine.py",
+    "bytes": 8718,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/differentiable_affine.py",
+    "exported_bytes": 8718
+  },
+  {
+    "source": "MammoFlow/models/dino_transformer.py",
+    "bytes": 15280,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/dino_transformer.py",
+    "exported_bytes": 15280
+  },
+  {
+    "source": "MammoFlow/models/efficient_net_custom_utils.py",
+    "bytes": 24813,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/efficient_net_custom_utils.py",
+    "exported_bytes": 24813
+  },
+  {
+    "source": "MammoFlow/models/losses.py",
+    "bytes": 24698,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/losses.py",
+    "exported_bytes": 24698
+  },
+  {
+    "source": "MammoFlow/models/mammo_aligner.py",
+    "bytes": 15504,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/mammo_aligner.py",
+    "exported_bytes": 15504
+  },
+  {
+    "source": "MammoFlow/models/mammo_clip_efficient_net.py",
+    "bytes": 16748,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/mammo_clip_efficient_net.py",
+    "exported_bytes": 16748
+  },
+  {
+    "source": "MammoFlow/models/preprocess.py",
+    "bytes": 5041,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/preprocess.py",
+    "exported_bytes": 5041
+  },
+  {
+    "source": "MammoFlow/models/preprocess_torch.py",
+    "bytes": 13952,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/preprocess_torch.py",
+    "exported_bytes": 13952
+  },
+  {
+    "source": "MammoFlow/models/utils.py",
+    "bytes": 5826,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/utils.py",
+    "exported_bytes": 5826
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/__init__.cpython-310.pyc",
+    "bytes": 151,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/__init__.cpython-312.pyc",
+    "bytes": 117,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/align_pectoral_line.cpython-310.pyc",
+    "bytes": 13288,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/align_pectoral_line.cpython-312.pyc",
+    "bytes": 28321,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/align_utils.cpython-310.pyc",
+    "bytes": 6266,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/align_utils.cpython-312.pyc",
+    "bytes": 12345,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/asl.cpython-312.pyc",
+    "bytes": 10014,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/balanced_sampler.cpython-312.pyc",
+    "bytes": 17334,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/biomedclip_bert.cpython-312.pyc",
+    "bytes": 2412,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/differentiable_affine.cpython-310.pyc",
+    "bytes": 5663,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/differentiable_affine.cpython-312.pyc",
+    "bytes": 10354,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/dino_transformer.cpython-312.pyc",
+    "bytes": 18868,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/efficient_net_custom_utils.cpython-312.pyc",
+    "bytes": 28329,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/losses.cpython-312.pyc",
+    "bytes": 29420,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/mammo_aligner.cpython-310.pyc",
+    "bytes": 6589,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/mammo_aligner.cpython-312.pyc",
+    "bytes": 13772,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/mammo_clip_efficient_net.cpython-312.pyc",
+    "bytes": 18327,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/preprocess.cpython-310.pyc",
+    "bytes": 3452,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/preprocess.cpython-312.pyc",
+    "bytes": 7068,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/preprocess_torch.cpython-310.pyc",
+    "bytes": 9492,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/preprocess_torch.cpython-312.pyc",
+    "bytes": 17137,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/__pycache__/utils.cpython-312.pyc",
+    "bytes": 7566,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__init__.py",
+    "bytes": 439,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/__init__.py",
+    "exported_bytes": 439
+  },
+  {
+    "source": "MammoFlow/models/layers/attention.py",
+    "bytes": 3719,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/attention.py",
+    "exported_bytes": 3719
+  },
+  {
+    "source": "MammoFlow/models/layers/block.py",
+    "bytes": 9835,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/block.py",
+    "exported_bytes": 9835
+  },
+  {
+    "source": "MammoFlow/models/layers/dino_head.py",
+    "bytes": 2065,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/dino_head.py",
+    "exported_bytes": 2065
+  },
+  {
+    "source": "MammoFlow/models/layers/drop_path.py",
+    "bytes": 1191,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/drop_path.py",
+    "exported_bytes": 1191
+  },
+  {
+    "source": "MammoFlow/models/layers/layer_scale.py",
+    "bytes": 847,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/layer_scale.py",
+    "exported_bytes": 847
+  },
+  {
+    "source": "MammoFlow/models/layers/mlp.py",
+    "bytes": 1309,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/mlp.py",
+    "exported_bytes": 1309
+  },
+  {
+    "source": "MammoFlow/models/layers/patch_embed.py",
+    "bytes": 2917,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/patch_embed.py",
+    "exported_bytes": 2917
+  },
+  {
+    "source": "MammoFlow/models/layers/swiglu_ffn.py",
+    "bytes": 2197,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "models/layers/swiglu_ffn.py",
+    "exported_bytes": 2197
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/__init__.cpython-312.pyc",
+    "bytes": 447,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/attention.cpython-312.pyc",
+    "bytes": 5720,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/block.cpython-312.pyc",
+    "bytes": 13300,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/dino_head.cpython-312.pyc",
+    "bytes": 3481,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/drop_path.cpython-312.pyc",
+    "bytes": 1587,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/layer_scale.cpython-312.pyc",
+    "bytes": 1352,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/mlp.cpython-312.pyc",
+    "bytes": 1779,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/patch_embed.cpython-312.pyc",
+    "bytes": 3998,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/models/layers/__pycache__/swiglu_ffn.cpython-312.pyc",
+    "bytes": 3149,
+    "git_state": "ignored",
+    "disposition": "omitted",
+    "reason": "generated Python bytecode; regenerate from source"
+  },
+  {
+    "source": "MammoFlow/scripts/eval_alignment.sh",
+    "bytes": 275,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "scripts/eval_alignment.sh",
+    "exported_bytes": 275
+  },
+  {
+    "source": "MammoFlow/scripts/infer_csaw.sh",
+    "bytes": 898,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "scripts/infer_csaw.sh",
+    "exported_bytes": 898
+  },
+  {
+    "source": "MammoFlow/scripts/infer_rsna.sh",
+    "bytes": 816,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "scripts/infer_rsna.sh",
+    "exported_bytes": 816
+  },
+  {
+    "source": "MammoFlow/scripts/infer_vindr.sh",
+    "bytes": 813,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "scripts/infer_vindr.sh",
+    "exported_bytes": 813
+  },
+  {
+    "source": "MammoFlow/scripts/train_csaw.sh",
+    "bytes": 1396,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "scripts/train_csaw.sh",
+    "exported_bytes": 1396
+  },
+  {
+    "source": "MammoFlow/scripts/train_rsna.sh",
+    "bytes": 1335,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "scripts/train_rsna.sh",
+    "exported_bytes": 1335
+  },
+  {
+    "source": "MammoFlow/scripts/train_vindr.sh",
+    "bytes": 1305,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "scripts/train_vindr.sh",
+    "exported_bytes": 1305
+  },
+  {
+    "source": "MammoFlow-gh-pages/.nojekyll",
+    "bytes": 0,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/.nojekyll",
+    "exported_bytes": 0
+  },
+  {
+    "source": "MammoFlow-gh-pages/README.md",
+    "bytes": 405,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/README.md",
+    "exported_bytes": 405
+  },
+  {
+    "source": "MammoFlow-gh-pages/index.html",
+    "bytes": 15345,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/index.html",
+    "exported_bytes": 15345
+  },
+  {
+    "source": "MammoFlow-gh-pages/static/css/index.css",
+    "bytes": 11875,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/static/css/index.css",
+    "exported_bytes": 11875
+  },
+  {
+    "source": "MammoFlow-gh-pages/static/images/mammoflow-icon.png",
+    "bytes": 171449,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/static/images/mammoflow-icon.png",
+    "exported_bytes": 171449,
+    "source_sha256": "47acbedcbeb0a6ba2eefdf22ca071b54a5f4e47b96dc65f3435499806e6c0d0c",
+    "export_sha256": "47acbedcbeb0a6ba2eefdf22ca071b54a5f4e47b96dc65f3435499806e6c0d0c"
+  },
+  {
+    "source": "MammoFlow-gh-pages/static/images/method.png",
+    "bytes": 328363,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/static/images/method.png",
+    "exported_bytes": 328363,
+    "source_sha256": "52b058bba9ded9a3ce4ffde339d15fcf71ed4753e02bb457816bcf345665faf0",
+    "export_sha256": "52b058bba9ded9a3ce4ffde339d15fcf71ed4753e02bb457816bcf345665faf0"
+  },
+  {
+    "source": "MammoFlow-gh-pages/static/images/teaser.png",
+    "bytes": 1452943,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/static/images/teaser.png",
+    "exported_bytes": 1452943,
+    "source_sha256": "6ef73257881847bdb6f6be86058235fd8db8ba56c9825d0b843bf6f1f832e76a",
+    "export_sha256": "6ef73257881847bdb6f6be86058235fd8db8ba56c9825d0b843bf6f1f832e76a"
+  },
+  {
+    "source": "MammoFlow-gh-pages/static/images/visualization.png",
+    "bytes": 1156773,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/static/images/visualization.png",
+    "exported_bytes": 1156773,
+    "source_sha256": "a4d4a1746689d805d7f214092c1f5e38180f095a5c984eb8c498cd9da4f991dc",
+    "export_sha256": "a4d4a1746689d805d7f214092c1f5e38180f095a5c984eb8c498cd9da4f991dc"
+  },
+  {
+    "source": "MammoFlow-gh-pages/static/js/index.js",
+    "bytes": 1006,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/MammoFlow-gh-pages/static/js/index.js",
+    "exported_bytes": 1006
+  },
+  {
+    "source": "mammo_flow_tex/llncs.cls",
+    "bytes": 43402,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/llncs.cls",
+    "exported_bytes": 43402
+  },
+  {
+    "source": "mammo_flow_tex/main.tex",
+    "bytes": 1772,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/main.tex",
+    "exported_bytes": 1772
+  },
+  {
+    "source": "mammo_flow_tex/ref.bib",
+    "bytes": 11292,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/ref.bib",
+    "exported_bytes": 11292
+  },
+  {
+    "source": "mammo_flow_tex/splncs04.bst",
+    "bytes": 32146,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/splncs04.bst",
+    "exported_bytes": 32146
+  },
+  {
+    "source": "mammo_flow_tex/build/main.aux",
+    "bytes": 8579,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/build/main.aux",
+    "exported_bytes": 8579
+  },
+  {
+    "source": "mammo_flow_tex/build/main.bbl",
+    "bytes": 6702,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/build/main.bbl",
+    "exported_bytes": 6702
+  },
+  {
+    "source": "mammo_flow_tex/build/main.blg",
+    "bytes": 915,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/build/main.blg",
+    "exported_bytes": 915
+  },
+  {
+    "source": "mammo_flow_tex/build/main.fdb_latexmk",
+    "bytes": 19136,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/build/main.fdb_latexmk",
+    "exported_bytes": 19136
+  },
+  {
+    "source": "mammo_flow_tex/build/main.fls",
+    "bytes": 18579,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/build/main.fls",
+    "exported_bytes": 18579
+  },
+  {
+    "source": "mammo_flow_tex/build/main.log",
+    "bytes": 26886,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/build/main.log",
+    "exported_bytes": 26886
+  },
+  {
+    "source": "mammo_flow_tex/build/main.out",
+    "bytes": 482,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/build/main.out",
+    "exported_bytes": 482
+  },
+  {
+    "source": "mammo_flow_tex/build/main.pdf",
+    "bytes": 1533664,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/build/main.pdf",
+    "exported_bytes": 1533664,
+    "source_sha256": "67f01ca6ea7a94019f8b4914872135ec84710f312f018fee8eb040c6d1df907a",
+    "export_sha256": "67f01ca6ea7a94019f8b4914872135ec84710f312f018fee8eb040c6d1df907a"
+  },
+  {
+    "source": "mammo_flow_tex/build/main.synctex.gz",
+    "bytes": 91429,
+    "git_state": "outside-repository/untracked",
+    "disposition": "omitted",
+    "reason": "regenerable PDF editor synchronization cache"
+  },
+  {
+    "source": "mammo_flow_tex/figs/method.pdf",
+    "bytes": 256268,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/figs/method.pdf",
+    "exported_bytes": 256268,
+    "source_sha256": "5083c9a8f96be2a263b3f144142409a86a5a0581d8c15c21037c4ea93a1071df",
+    "export_sha256": "5083c9a8f96be2a263b3f144142409a86a5a0581d8c15c21037c4ea93a1071df"
+  },
+  {
+    "source": "mammo_flow_tex/figs/teaser.pdf",
+    "bytes": 602037,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/figs/teaser.pdf",
+    "exported_bytes": 602037,
+    "source_sha256": "83717a19c689b0d339319121dd53cdebb243f13efba80ef4af38909eb6e7a00c",
+    "export_sha256": "83717a19c689b0d339319121dd53cdebb243f13efba80ef4af38909eb6e7a00c"
+  },
+  {
+    "source": "mammo_flow_tex/figs/visualization.pdf",
+    "bytes": 333735,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/figs/visualization.pdf",
+    "exported_bytes": 333735,
+    "source_sha256": "40be916e4f6ddd8f0a8720af9e150d125d17e9d6c5ac47d693e67663e2500195",
+    "export_sha256": "40be916e4f6ddd8f0a8720af9e150d125d17e9d6c5ac47d693e67663e2500195"
+  },
+  {
+    "source": "mammo_flow_tex/floats/fig1_teaser.tex",
+    "bytes": 387,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/floats/fig1_teaser.tex",
+    "exported_bytes": 387
+  },
+  {
+    "source": "mammo_flow_tex/floats/fig2_method.tex",
+    "bytes": 575,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/floats/fig2_method.tex",
+    "exported_bytes": 575
+  },
+  {
+    "source": "mammo_flow_tex/floats/fig3_visualization.tex",
+    "bytes": 573,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/floats/fig3_visualization.tex",
+    "exported_bytes": 573
+  },
+  {
+    "source": "mammo_flow_tex/floats/tab1_main.tex",
+    "bytes": 1603,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/floats/tab1_main.tex",
+    "exported_bytes": 1603
+  },
+  {
+    "source": "mammo_flow_tex/floats/tab2_ablation.tex",
+    "bytes": 1030,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/floats/tab2_ablation.tex",
+    "exported_bytes": 1030
+  },
+  {
+    "source": "mammo_flow_tex/floats/tab3_4_human_classification.tex",
+    "bytes": 1474,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/floats/tab3_4_human_classification.tex",
+    "exported_bytes": 1474
+  },
+  {
+    "source": "mammo_flow_tex/parts/0_abstract.tex",
+    "bytes": 1495,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/parts/0_abstract.tex",
+    "exported_bytes": 1495
+  },
+  {
+    "source": "mammo_flow_tex/parts/1_intro.tex",
+    "bytes": 3412,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/parts/1_intro.tex",
+    "exported_bytes": 3412
+  },
+  {
+    "source": "mammo_flow_tex/parts/2_method.tex",
+    "bytes": 8111,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/parts/2_method.tex",
+    "exported_bytes": 8111
+  },
+  {
+    "source": "mammo_flow_tex/parts/3_experiment.tex",
+    "bytes": 7004,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/parts/3_experiment.tex",
+    "exported_bytes": 7004
+  },
+  {
+    "source": "mammo_flow_tex/parts/4_conclusion.tex",
+    "bytes": 941,
+    "git_state": "outside-repository/untracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_flow_tex/parts/4_conclusion.tex",
+    "exported_bytes": 941
+  },
+  {
+    "source": "mammo_sd/.gitignore",
+    "bytes": 177,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/.gitignore",
+    "exported_bytes": 177
+  },
+  {
+    "source": "mammo_sd/README.md",
+    "bytes": 1795,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/README.md",
+    "exported_bytes": 1795
+  },
+  {
+    "source": "mammo_sd/compute_alignment_score.py",
+    "bytes": 17090,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/compute_alignment_score.py",
+    "exported_bytes": 17090
+  },
+  {
+    "source": "mammo_sd/cut_mammo.py",
+    "bytes": 2100,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/cut_mammo.py",
+    "exported_bytes": 2100
+  },
+  {
+    "source": "mammo_sd/environment.yml",
+    "bytes": 9807,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/environment.yml",
+    "exported_bytes": 9807
+  },
+  {
+    "source": "mammo_sd/extract_denoised_steps.py",
+    "bytes": 10575,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/extract_denoised_steps.py",
+    "exported_bytes": 10577
+  },
+  {
+    "source": "mammo_sd/fd_compute.sh",
+    "bytes": 770,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/fd_compute.sh",
+    "exported_bytes": 770
+  },
+  {
+    "source": "mammo_sd/finetune_sd.py",
+    "bytes": 9488,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/finetune_sd.py",
+    "exported_bytes": 9488
+  },
+  {
+    "source": "mammo_sd/get_inference_images.sh",
+    "bytes": 248,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/get_inference_images.sh",
+    "exported_bytes": 248
+  },
+  {
+    "source": "mammo_sd/inference_sd35_lora.py",
+    "bytes": 28497,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/inference_sd35_lora.py",
+    "exported_bytes": 28497
+  },
+  {
+    "source": "mammo_sd/opt.py",
+    "bytes": 8852,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/opt.py",
+    "exported_bytes": 8852
+  },
+  {
+    "source": "mammo_sd/pectoral-segmentation.ipynb",
+    "bytes": 4919428,
+    "git_state": "tracked",
+    "reason": "sanitized source; text evidence exported separately; restricted outputs inventoried",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/pectoral-segmentation.ipynb",
+    "exported_bytes": 89274,
+    "source_sha256": "87ff49daaeaf8d2790737127ae45fde75f9ca676ee7be9155dcf877b8d5bc2db",
+    "export_sha256": "bab50bf95f95cde786d1b9a9a94a84f1b14f2ea4d1afa7597a3eff07b391a127"
+  },
+  {
+    "source": "mammo_sd/plot_miccai.ipynb",
+    "bytes": 555054,
+    "git_state": "tracked",
+    "reason": "sanitized source; text evidence exported separately; restricted outputs inventoried",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/plot_miccai.ipynb",
+    "exported_bytes": 21085,
+    "source_sha256": "160b080645db5345fab459e456e359e8fccc7ff64f58efd87ca3ec62e243d0bd",
+    "export_sha256": "457df6003d6d2478e3afa7afccbbf7d9e0e54eb78031aaee1de066fa70aabfc1"
+  },
+  {
+    "source": "mammo_sd/prepare_csaw_dataset.py",
+    "bytes": 5910,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/prepare_csaw_dataset.py",
+    "exported_bytes": 5911
+  },
+  {
+    "source": "mammo_sd/prepare_rsna_dataset.py",
+    "bytes": 4983,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/prepare_rsna_dataset.py",
+    "exported_bytes": 4983
+  },
+  {
+    "source": "mammo_sd/prepare_vindr_dataset.py",
+    "bytes": 4732,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/prepare_vindr_dataset.py",
+    "exported_bytes": 4732
+  },
+  {
+    "source": "mammo_sd/test.ipynb",
+    "bytes": 62497,
+    "git_state": "tracked",
+    "reason": "sanitized source; text evidence exported separately; restricted outputs inventoried",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/test.ipynb",
+    "exported_bytes": 45258,
+    "source_sha256": "8a7d86a6667e6694b709ae2bad945748401d57b1079e03532aa2c47c3004d1d9",
+    "export_sha256": "25e1d564d5c17ca19cb5e7924748cd0f3c9117f0bb37900a1d749b90ce25d29c"
+  },
+  {
+    "source": "mammo_sd/train_classification.py",
+    "bytes": 66637,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/train_classification.py",
+    "exported_bytes": 66637
+  },
+  {
+    "source": "mammo_sd/train_classification_mv.py",
+    "bytes": 69018,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/train_classification_mv.py",
+    "exported_bytes": 69018
+  },
+  {
+    "source": "mammo_sd/train_sd.py",
+    "bytes": 9699,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/train_sd.py",
+    "exported_bytes": 9699
+  },
+  {
+    "source": "mammo_sd/train_sd35_lora.py",
+    "bytes": 87554,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/train_sd35_lora.py",
+    "exported_bytes": 87554
+  },
+  {
+    "source": "mammo_sd/train_sd35_lora_mv.py",
+    "bytes": 103612,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/train_sd35_lora_mv.py",
+    "exported_bytes": 103612
+  },
+  {
+    "source": "mammo_sd/train_sd35_lora_tiled.py",
+    "bytes": 85111,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/train_sd35_lora_tiled.py",
+    "exported_bytes": 85111
+  },
+  {
+    "source": "mammo_sd/train_sdxl_lora.py",
+    "bytes": 63119,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/train_sdxl_lora.py",
+    "exported_bytes": 63119
+  },
+  {
+    "source": "mammo_sd/transform_dataset_structure.py",
+    "bytes": 1992,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/transform_dataset_structure.py",
+    "exported_bytes": 1992
+  },
+  {
+    "source": "mammo_sd/wrap_inference_images.sh",
+    "bytes": 100,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/wrap_inference_images.sh",
+    "exported_bytes": 100
+  },
+  {
+    "source": "mammo_sd/config/1gpu_config.yaml",
+    "bytes": 485,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/config/1gpu_config.yaml",
+    "exported_bytes": 485
+  },
+  {
+    "source": "mammo_sd/config/1gpu_no_ds_config.yaml",
+    "bytes": 340,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/config/1gpu_no_ds_config.yaml",
+    "exported_bytes": 340
+  },
+  {
+    "source": "mammo_sd/config/2gpu_config.yaml",
+    "bytes": 485,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/config/2gpu_config.yaml",
+    "exported_bytes": 485
+  },
+  {
+    "source": "mammo_sd/dataset/__init__.py",
+    "bytes": 0,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/__init__.py",
+    "exported_bytes": 0
+  },
+  {
+    "source": "mammo_sd/dataset/argo_translator.py",
+    "bytes": 2449,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/argo_translator.py",
+    "exported_bytes": 2449
+  },
+  {
+    "source": "mammo_sd/dataset/concat_dataset.py",
+    "bytes": 1019,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/concat_dataset.py",
+    "exported_bytes": 1019
+  },
+  {
+    "source": "mammo_sd/dataset/constants_val.py",
+    "bytes": 23743,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/constants_val.py",
+    "exported_bytes": 23730
+  },
+  {
+    "source": "mammo_sd/dataset/csaw.py",
+    "bytes": 15848,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/csaw.py",
+    "exported_bytes": 15850
+  },
+  {
+    "source": "mammo_sd/dataset/embed.py",
+    "bytes": 12440,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/embed.py",
+    "exported_bytes": 12440
+  },
+  {
+    "source": "mammo_sd/dataset/rsna_mammo.py",
+    "bytes": 13426,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/rsna_mammo.py",
+    "exported_bytes": 13426
+  },
+  {
+    "source": "mammo_sd/dataset/synthetic_data.py",
+    "bytes": 8404,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/synthetic_data.py",
+    "exported_bytes": 8404
+  },
+  {
+    "source": "mammo_sd/dataset/transforms.py",
+    "bytes": 24497,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/transforms.py",
+    "exported_bytes": 24497
+  },
+  {
+    "source": "mammo_sd/dataset/utils.py",
+    "bytes": 8623,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/utils.py",
+    "exported_bytes": 8623
+  },
+  {
+    "source": "mammo_sd/dataset/vindr.py",
+    "bytes": 20814,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/dataset/vindr.py",
+    "exported_bytes": 20814
+  },
+  {
+    "source": "mammo_sd/models/__init__.py",
+    "bytes": 0,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/__init__.py",
+    "exported_bytes": 0
+  },
+  {
+    "source": "mammo_sd/models/align_pectoral_line.py",
+    "bytes": 25255,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/align_pectoral_line.py",
+    "exported_bytes": 25255
+  },
+  {
+    "source": "mammo_sd/models/align_utils.py",
+    "bytes": 6570,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/align_utils.py",
+    "exported_bytes": 6570
+  },
+  {
+    "source": "mammo_sd/models/asl.py",
+    "bytes": 6824,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/asl.py",
+    "exported_bytes": 6824
+  },
+  {
+    "source": "mammo_sd/models/balanced_sampler.py",
+    "bytes": 16384,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/balanced_sampler.py",
+    "exported_bytes": 16384
+  },
+  {
+    "source": "mammo_sd/models/biomedclip_bert.py",
+    "bytes": 1287,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/biomedclip_bert.py",
+    "exported_bytes": 1287
+  },
+  {
+    "source": "mammo_sd/models/differentiable_affine.py",
+    "bytes": 8718,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/differentiable_affine.py",
+    "exported_bytes": 8718
+  },
+  {
+    "source": "mammo_sd/models/dino_transformer.py",
+    "bytes": 15280,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/dino_transformer.py",
+    "exported_bytes": 15280
+  },
+  {
+    "source": "mammo_sd/models/dit.py",
+    "bytes": 15053,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/dit.py",
+    "exported_bytes": 15053
+  },
+  {
+    "source": "mammo_sd/models/dit_diffusion.py",
+    "bytes": 38964,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/dit_diffusion.py",
+    "exported_bytes": 38964
+  },
+  {
+    "source": "mammo_sd/models/efficient_net_custom_utils.py",
+    "bytes": 24813,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/efficient_net_custom_utils.py",
+    "exported_bytes": 24813
+  },
+  {
+    "source": "mammo_sd/models/losses.py",
+    "bytes": 24698,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/losses.py",
+    "exported_bytes": 24698
+  },
+  {
+    "source": "mammo_sd/models/mammo_aligner.py",
+    "bytes": 15504,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/mammo_aligner.py",
+    "exported_bytes": 15504
+  },
+  {
+    "source": "mammo_sd/models/mammo_clip_efficient_net.py",
+    "bytes": 16748,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/mammo_clip_efficient_net.py",
+    "exported_bytes": 16748
+  },
+  {
+    "source": "mammo_sd/models/preprocess.py",
+    "bytes": 5041,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/preprocess.py",
+    "exported_bytes": 5041
+  },
+  {
+    "source": "mammo_sd/models/preprocess_torch.py",
+    "bytes": 13952,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/preprocess_torch.py",
+    "exported_bytes": 13952
+  },
+  {
+    "source": "mammo_sd/models/sd35_lora_finetuner.py",
+    "bytes": 30833,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/sd35_lora_finetuner.py",
+    "exported_bytes": 30833
+  },
+  {
+    "source": "mammo_sd/models/sd_diffusion.py",
+    "bytes": 40094,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/sd_diffusion.py",
+    "exported_bytes": 40094
+  },
+  {
+    "source": "mammo_sd/models/sd_lora_finetuner.py",
+    "bytes": 39005,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/sd_lora_finetuner.py",
+    "exported_bytes": 39005
+  },
+  {
+    "source": "mammo_sd/models/utils.py",
+    "bytes": 5839,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/utils.py",
+    "exported_bytes": 5826
+  },
+  {
+    "source": "mammo_sd/models/layers/__init__.py",
+    "bytes": 439,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/__init__.py",
+    "exported_bytes": 439
+  },
+  {
+    "source": "mammo_sd/models/layers/attention.py",
+    "bytes": 3771,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/attention.py",
+    "exported_bytes": 3771
+  },
+  {
+    "source": "mammo_sd/models/layers/block.py",
+    "bytes": 9883,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/block.py",
+    "exported_bytes": 9883
+  },
+  {
+    "source": "mammo_sd/models/layers/dino_head.py",
+    "bytes": 2065,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/dino_head.py",
+    "exported_bytes": 2065
+  },
+  {
+    "source": "mammo_sd/models/layers/drop_path.py",
+    "bytes": 1191,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/drop_path.py",
+    "exported_bytes": 1191
+  },
+  {
+    "source": "mammo_sd/models/layers/layer_scale.py",
+    "bytes": 847,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/layer_scale.py",
+    "exported_bytes": 847
+  },
+  {
+    "source": "mammo_sd/models/layers/mlp.py",
+    "bytes": 1309,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/mlp.py",
+    "exported_bytes": 1309
+  },
+  {
+    "source": "mammo_sd/models/layers/patch_embed.py",
+    "bytes": 2917,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/patch_embed.py",
+    "exported_bytes": 2917
+  },
+  {
+    "source": "mammo_sd/models/layers/swiglu_ffn.py",
+    "bytes": 2246,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/models/layers/swiglu_ffn.py",
+    "exported_bytes": 2246
+  },
+  {
+    "source": "mammo_sd/scripts/dev.sbat",
+    "bytes": 1146,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/dev.sbat",
+    "exported_bytes": 1146
+  },
+  {
+    "source": "mammo_sd/scripts/dev_mv.sbat",
+    "bytes": 1235,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/dev_mv.sbat",
+    "exported_bytes": 1235
+  },
+  {
+    "source": "mammo_sd/scripts/eval_alignment.sh",
+    "bytes": 20087,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/eval_alignment.sh",
+    "exported_bytes": 20087
+  },
+  {
+    "source": "mammo_sd/scripts/eval_frd_fid.sh",
+    "bytes": 13328,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/eval_frd_fid.sh",
+    "exported_bytes": 13328
+  },
+  {
+    "source": "mammo_sd/scripts/eval_frd_fid2.sh",
+    "bytes": 8240,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/eval_frd_fid2.sh",
+    "exported_bytes": 8240
+  },
+  {
+    "source": "mammo_sd/scripts/fetch_images.py",
+    "bytes": 2915,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/fetch_images.py",
+    "exported_bytes": 2915
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora.sbat",
+    "bytes": 567,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora.sbat",
+    "exported_bytes": 567
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_dino_percep_mask.sbat",
+    "bytes": 1161,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_dino_percep_mask.sbat",
+    "exported_bytes": 1161
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_long.sbat",
+    "bytes": 707,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_long.sbat",
+    "exported_bytes": 707
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_lpips_mask.sbat",
+    "bytes": 1135,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_lpips_mask.sbat",
+    "exported_bytes": 1135
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_no_aug.sbat",
+    "bytes": 990,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug.sbat",
+    "exported_bytes": 990
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_no_aug_mask.sbat",
+    "bytes": 1052,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask.sbat",
+    "exported_bytes": 1052
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32.sbat",
+    "bytes": 1055,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32.sbat",
+    "exported_bytes": 1055
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_1024.sbat",
+    "bytes": 1071,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_1024.sbat",
+    "exported_bytes": 1071
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_biomed.sbat",
+    "bytes": 1098,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_biomed.sbat",
+    "exported_bytes": 1098
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_biomed_1024.sbat",
+    "bytes": 1115,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_no_aug_mask_32_biomed_1024.sbat",
+    "exported_bytes": 1115
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_vindr_no_aug_mask_32.sbat",
+    "bytes": 986,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_vindr_no_aug_mask_32.sbat",
+    "exported_bytes": 986
+  },
+  {
+    "source": "mammo_sd/scripts/finetune_sd_lora_vindr_no_aug_mask_32_1024.sbat",
+    "bytes": 1116,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/finetune_sd_lora_vindr_no_aug_mask_32_1024.sbat",
+    "exported_bytes": 1116
+  },
+  {
+    "source": "mammo_sd/scripts/sampling_images.sbat",
+    "bytes": 1173,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/sampling_images.sbat",
+    "exported_bytes": 1173
+  },
+  {
+    "source": "mammo_sd/scripts/train_dit_b_2_struct_lang_1024.sbat",
+    "bytes": 998,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_dit_b_2_struct_lang_1024.sbat",
+    "exported_bytes": 998
+  },
+  {
+    "source": "mammo_sd/scripts/train_dit_b_2_struct_lang_mama_percep.sbat",
+    "bytes": 1043,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_dit_b_2_struct_lang_mama_percep.sbat",
+    "exported_bytes": 1043
+  },
+  {
+    "source": "mammo_sd/scripts/train_dit_b_2_struct_no_aug.sbat",
+    "bytes": 1068,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_dit_b_2_struct_no_aug.sbat",
+    "exported_bytes": 1068
+  },
+  {
+    "source": "mammo_sd/scripts/train_dit_b_2_struct_no_aug_1024.sbat",
+    "bytes": 947,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_dit_b_2_struct_no_aug_1024.sbat",
+    "exported_bytes": 947
+  },
+  {
+    "source": "mammo_sd/scripts/train_dit_b_2_vindr_no_aug_1024.sbat",
+    "bytes": 864,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_dit_b_2_vindr_no_aug_1024.sbat",
+    "exported_bytes": 864
+  },
+  {
+    "source": "mammo_sd/scripts/train_dit_b_2_vindr_no_aug_1024_lang.sbat",
+    "bytes": 996,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_dit_b_2_vindr_no_aug_1024_lang.sbat",
+    "exported_bytes": 996
+  },
+  {
+    "source": "mammo_sd/scripts/train_dit_b_2_vindr_no_aug_lang.sbat",
+    "bytes": 988,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_dit_b_2_vindr_no_aug_lang.sbat",
+    "exported_bytes": 988
+  },
+  {
+    "source": "mammo_sd/scripts/train_dit_b_4_struct_no_aug_1024.sbat",
+    "bytes": 943,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_dit_b_4_struct_no_aug_1024.sbat",
+    "exported_bytes": 943
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_4view_fft_rsna.sbat",
+    "bytes": 1913,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_4view_fft_rsna.sbat",
+    "exported_bytes": 1913
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_4view_fft_short.sbat",
+    "bytes": 2635,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_4view_fft_short.sbat",
+    "exported_bytes": 2635
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_4view_fft_short_5e-6.sbat",
+    "bytes": 2669,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_4view_fft_short_5e-6.sbat",
+    "exported_bytes": 2669
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_embed.sbat",
+    "bytes": 1409,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_embed.sbat",
+    "exported_bytes": 1409
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_embed_1024.sbat",
+    "bytes": 2273,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_embed_1024.sbat",
+    "exported_bytes": 2273
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_embed_1e-4.sbat",
+    "bytes": 1424,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_embed_1e-4.sbat",
+    "exported_bytes": 1424
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_embed_40k.sbat",
+    "bytes": 1417,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_embed_40k.sbat",
+    "exported_bytes": 1417
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_rsna.sbat",
+    "bytes": 1777,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_rsna.sbat",
+    "exported_bytes": 1777
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_rsna_1024.sbat",
+    "bytes": 1846,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_rsna_1024.sbat",
+    "exported_bytes": 1846
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_rsna_short.sbat",
+    "bytes": 1890,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_rsna_short.sbat",
+    "exported_bytes": 1890
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_rsna_short_1024.sbat",
+    "bytes": 1896,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_rsna_short_1024.sbat",
+    "exported_bytes": 1896
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short.sbat",
+    "bytes": 1990,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short.sbat",
+    "exported_bytes": 1990
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_1024.sbat",
+    "bytes": 1543,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_1024.sbat",
+    "exported_bytes": 1543
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_1e-4.sbat",
+    "bytes": 1510,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_1e-4.sbat",
+    "exported_bytes": 1510
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_40k.sbat",
+    "bytes": 3066,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_40k.sbat",
+    "exported_bytes": 3066
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_768.sbat",
+    "bytes": 2067,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_768.sbat",
+    "exported_bytes": 2067
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_nonorm.sbat",
+    "bytes": 1629,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_nonorm.sbat",
+    "exported_bytes": 1629
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict.sbat",
+    "bytes": 3155,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict.sbat",
+    "exported_bytes": 3155
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict_10pct_sampled.sbat",
+    "bytes": 3297,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_10pct_sampled.sbat",
+    "exported_bytes": 3297
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna.sbat",
+    "bytes": 3259,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna.sbat",
+    "exported_bytes": 3259
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna_1024.sbat",
+    "bytes": 3304,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna_1024.sbat",
+    "exported_bytes": 3304
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna_contrast.sbat",
+    "bytes": 3337,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_rsna_contrast.sbat",
+    "exported_bytes": 3337
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna.sbat",
+    "bytes": 3786,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna.sbat",
+    "exported_bytes": 3786
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna_1024.sbat",
+    "bytes": 3897,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna_1024.sbat",
+    "exported_bytes": 3897
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna_contrast.sbat",
+    "bytes": 3908,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_csaw_vindr_rsna_contrast.sbat",
+    "exported_bytes": 3908
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_short_strict_sampled.sbat",
+    "bytes": 3237,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_short_strict_sampled.sbat",
+    "exported_bytes": 3237
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_vindr.sbat",
+    "bytes": 1882,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_vindr.sbat",
+    "exported_bytes": 1882
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_vindr_1024.sbat",
+    "bytes": 1427,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_vindr_1024.sbat",
+    "exported_bytes": 1427
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_fft_vindr_short.sbat",
+    "bytes": 1995,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_fft_vindr_short.sbat",
+    "exported_bytes": 1995
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_large_lora16_text_short_1024_cos.sbat",
+    "bytes": 1616,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_large_lora16_text_short_1024_cos.sbat",
+    "exported_bytes": 1616
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora128_short.sbat",
+    "bytes": 1504,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora128_short.sbat",
+    "exported_bytes": 1504
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora16_embed_1024_cos.sbat",
+    "bytes": 1476,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora16_embed_1024_cos.sbat",
+    "exported_bytes": 1476
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora16_embed_1024_cos_lr1e4.sbat",
+    "bytes": 1497,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora16_embed_1024_cos_lr1e4.sbat",
+    "exported_bytes": 1497
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora16_embed_1024_cos_lr1e5.sbat",
+    "bytes": 1497,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora16_embed_1024_cos_lr1e5.sbat",
+    "exported_bytes": 1497
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora16_embed_text_1024_cos.sbat",
+    "bytes": 1521,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora16_embed_text_1024_cos.sbat",
+    "exported_bytes": 1521
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora16_text_short_1024_cos.sbat",
+    "bytes": 1599,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora16_text_short_1024_cos.sbat",
+    "exported_bytes": 1599
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32.sbat",
+    "bytes": 1557,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32.sbat",
+    "exported_bytes": 1557
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_embed.sbat",
+    "bytes": 1501,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_embed.sbat",
+    "exported_bytes": 1501
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_embed_1024.sbat",
+    "bytes": 1513,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_embed_1024.sbat",
+    "exported_bytes": 1513
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_embed_1024_cos_lr1e5.sbat",
+    "bytes": 1503,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_embed_1024_cos_lr1e5.sbat",
+    "exported_bytes": 1503
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_embed_1024_lr2e5.sbat",
+    "bytes": 1529,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_embed_1024_lr2e5.sbat",
+    "exported_bytes": 1529
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_embed_cos_lr1e5.sbat",
+    "bytes": 1499,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_embed_cos_lr1e5.sbat",
+    "exported_bytes": 1499
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_embed_lr1e5.sbat",
+    "bytes": 1491,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_embed_lr1e5.sbat",
+    "exported_bytes": 1491
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_embed_lr2e5.sbat",
+    "bytes": 1517,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_embed_lr2e5.sbat",
+    "exported_bytes": 1517
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_short.sbat",
+    "bytes": 1500,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_short.sbat",
+    "exported_bytes": 1500
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_short_1024.sbat",
+    "bytes": 1525,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024.sbat",
+    "exported_bytes": 1525
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_short_1024_30k.sbat",
+    "bytes": 1525,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_30k.sbat",
+    "exported_bytes": 1525
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_short_1024_no_cancer.sbat",
+    "bytes": 1597,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_cancer.sbat",
+    "exported_bytes": 1597
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_short_1024_no_later.sbat",
+    "bytes": 1587,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_later.sbat",
+    "exported_bytes": 1587
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_short_1024_no_view.sbat",
+    "bytes": 1593,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_short_1024_no_view.sbat",
+    "exported_bytes": 1593
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora32_short_40k.sbat",
+    "bytes": 1609,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora32_short_40k.sbat",
+    "exported_bytes": 1609
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora64_short.sbat",
+    "bytes": 1513,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora64_short.sbat",
+    "exported_bytes": 1513
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora64_short_1024.sbat",
+    "bytes": 1609,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora64_short_1024.sbat",
+    "exported_bytes": 1609
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora64_short_1024_alpha128.sbat",
+    "bytes": 1625,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora64_short_1024_alpha128.sbat",
+    "exported_bytes": 1625
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_lora64_short_1e-5.sbat",
+    "bytes": 1516,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_lora64_short_1e-5.sbat",
+    "exported_bytes": 1516
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_ch_fft_better_40k.sbat",
+    "bytes": 3331,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_40k.sbat",
+    "exported_bytes": 3331
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_ch_fft_better_csaw_rsna_vindr_contrast_40k.sbat",
+    "bytes": 3676,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_csaw_rsna_vindr_contrast_40k.sbat",
+    "exported_bytes": 3676
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_ch_fft_better_rsna_40k.sbat",
+    "bytes": 2500,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_rsna_40k.sbat",
+    "exported_bytes": 2500
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_ch_fft_better_vindr_40k.sbat",
+    "bytes": 2509,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_better_vindr_40k.sbat",
+    "exported_bytes": 2509
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_ch_fft_short.sbat",
+    "bytes": 1535,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_ch_fft_short.sbat",
+    "exported_bytes": 1535
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_ch_lora32_short.sbat",
+    "bytes": 1538,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_ch_lora32_short.sbat",
+    "exported_bytes": 1538
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_fft_rsna.sbat",
+    "bytes": 1923,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_fft_rsna.sbat",
+    "exported_bytes": 1923
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_fft_rsna_1024.sbat",
+    "bytes": 2051,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_fft_rsna_1024.sbat",
+    "exported_bytes": 2051
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_fft_rsna_40k.sbat",
+    "bytes": 1939,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_fft_rsna_40k.sbat",
+    "exported_bytes": 1939
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_same_view_ch_fft_short.sbat",
+    "bytes": 1544,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_same_view_ch_fft_short.sbat",
+    "exported_bytes": 1544
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_same_view_ch_lora32_short.sbat",
+    "bytes": 1547,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_same_view_ch_lora32_short.sbat",
+    "exported_bytes": 1547
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_same_view_fft_rsna.sbat",
+    "bytes": 1874,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_same_view_fft_rsna.sbat",
+    "exported_bytes": 1874
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_better.sbat",
+    "bytes": 3291,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_better.sbat",
+    "exported_bytes": 3291
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_better_40k.sbat",
+    "bytes": 3327,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_better_40k.sbat",
+    "exported_bytes": 3327
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_short.sbat",
+    "bytes": 3161,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_fft_short.sbat",
+    "exported_bytes": 3161
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_same_view_sbs_lora32_short.sbat",
+    "bytes": 1535,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_same_view_sbs_lora32_short.sbat",
+    "exported_bytes": 1535
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better.sbat",
+    "bytes": 3796,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better.sbat",
+    "exported_bytes": 3796
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_1024.sbat",
+    "bytes": 3320,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_1024.sbat",
+    "exported_bytes": 3320
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k.sbat",
+    "bytes": 3355,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k.sbat",
+    "exported_bytes": 3355
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_cancer.sbat",
+    "bytes": 3365,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_cancer.sbat",
+    "exported_bytes": 3365
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_contrast_emd_loss1.sbat",
+    "bytes": 3560,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_contrast_emd_loss1.sbat",
+    "exported_bytes": 3560
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1.sbat",
+    "bytes": 3623,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1.sbat",
+    "exported_bytes": 3623
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_cosine.sbat",
+    "bytes": 3780,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_cosine.sbat",
+    "exported_bytes": 3780
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_linear.sbat",
+    "bytes": 3780,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss1_linear.sbat",
+    "exported_bytes": 3780
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss2.sbat",
+    "bytes": 3534,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss2.sbat",
+    "exported_bytes": 3534
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3.sbat",
+    "bytes": 3619,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3.sbat",
+    "exported_bytes": 3619
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine.sbat",
+    "bytes": 3562,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine.sbat",
+    "exported_bytes": 3562
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine_cancer.sbat",
+    "bytes": 4434,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine_cancer.sbat",
+    "exported_bytes": 4434
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine_health.sbat",
+    "bytes": 3744,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_cosine_health.sbat",
+    "exported_bytes": 3744
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_linear.sbat",
+    "bytes": 3610,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_linear.sbat",
+    "exported_bytes": 3610
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_no_smooth.sbat",
+    "bytes": 3792,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss3_no_smooth.sbat",
+    "exported_bytes": 3792
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss4.sbat",
+    "bytes": 3468,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_emd_loss4.sbat",
+    "exported_bytes": 3468
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_health.sbat",
+    "bytes": 3365,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_40k_health.sbat",
+    "exported_bytes": 3365
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_768.sbat",
+    "bytes": 3285,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_768.sbat",
+    "exported_bytes": 3285
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_1024.sbat",
+    "bytes": 3905,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_1024.sbat",
+    "exported_bytes": 3905
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k.sbat",
+    "bytes": 3901,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k.sbat",
+    "exported_bytes": 3901
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast.sbat",
+    "bytes": 4023,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast.sbat",
+    "exported_bytes": 4023
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1.sbat",
+    "bytes": 4408,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1.sbat",
+    "exported_bytes": 4408
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1_cosine.sbat",
+    "bytes": 5565,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1_cosine.sbat",
+    "exported_bytes": 5565
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1_linear.sbat",
+    "bytes": 5565,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss1_linear.sbat",
+    "exported_bytes": 5565
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine.sbat",
+    "bytes": 5564,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine.sbat",
+    "exported_bytes": 5564
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine_cancer.sbat",
+    "bytes": 5771,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine_cancer.sbat",
+    "exported_bytes": 5771
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine_health.sbat",
+    "bytes": 5771,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_cosine_health.sbat",
+    "exported_bytes": 5771
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_linear.sbat",
+    "bytes": 5564,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_contrast_emd_loss2_linear.sbat",
+    "exported_bytes": 5564
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss1_cosine.sbat",
+    "bytes": 5407,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss1_cosine.sbat",
+    "exported_bytes": 5407
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine.sbat",
+    "bytes": 5406,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine.sbat",
+    "exported_bytes": 5406
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine_cancer.sbat",
+    "bytes": 5613,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine_cancer.sbat",
+    "exported_bytes": 5613
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine_health.sbat",
+    "bytes": 5613,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_40k_emd_loss2_cosine_health.sbat",
+    "exported_bytes": 5613
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k.sbat",
+    "bytes": 4771,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k.sbat",
+    "exported_bytes": 4771
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_clahe_emd_loss2_cosine_cc_first.sbat",
+    "bytes": 5774,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_clahe_emd_loss2_cosine_cc_first.sbat",
+    "exported_bytes": 5774
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast.sbat",
+    "bytes": 4816,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast.sbat",
+    "exported_bytes": 4816
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1.sbat",
+    "bytes": 4884,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1.sbat",
+    "exported_bytes": 4884
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1_cosine.sbat",
+    "bytes": 5015,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1_cosine.sbat",
+    "exported_bytes": 5015
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1_linear.sbat",
+    "bytes": 5017,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss1_linear.sbat",
+    "exported_bytes": 5017
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2.sbat",
+    "bytes": 4925,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2.sbat",
+    "exported_bytes": 4925
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine.sbat",
+    "bytes": 5056,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine.sbat",
+    "exported_bytes": 5056
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine_cancer.sbat",
+    "bytes": 5913,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine_cancer.sbat",
+    "exported_bytes": 5913
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine_cc_first.sbat",
+    "bytes": 5799,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_cosine_cc_first.sbat",
+    "exported_bytes": 5799
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_linear.sbat",
+    "bytes": 5056,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss2_linear.sbat",
+    "exported_bytes": 5056
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3.sbat",
+    "bytes": 4926,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3.sbat",
+    "exported_bytes": 4926
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_cosine.sbat",
+    "bytes": 5057,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_cosine.sbat",
+    "exported_bytes": 5057
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_cosine_cancer.sbat",
+    "bytes": 5914,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_cosine_cancer.sbat",
+    "exported_bytes": 5914
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_linear.sbat",
+    "bytes": 5057,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_contrast_emd_loss3_linear.sbat",
+    "exported_bytes": 5057
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine.sbat",
+    "bytes": 4916,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine.sbat",
+    "exported_bytes": 4916
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_cancer.sbat",
+    "bytes": 6640,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_cancer.sbat",
+    "exported_bytes": 6640
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_cc_first.sbat",
+    "bytes": 5717,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_cc_first.sbat",
+    "exported_bytes": 5717
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_health.sbat",
+    "bytes": 5143,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_cosine_health.sbat",
+    "exported_bytes": 5143
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_linear.sbat",
+    "bytes": 4916,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_40k_emd_loss2_linear.sbat",
+    "exported_bytes": 4916
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_768_40k.sbat",
+    "bytes": 4630,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_csaw_rsna_vindr_768_40k.sbat",
+    "exported_bytes": 4630
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k.sbat",
+    "bytes": 2004,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k.sbat",
+    "exported_bytes": 2004
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_1024.sbat",
+    "bytes": 2100,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_1024.sbat",
+    "exported_bytes": 2100
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_contrast.sbat",
+    "bytes": 2118,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_contrast.sbat",
+    "exported_bytes": 2118
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss1.sbat",
+    "bytes": 2694,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss1.sbat",
+    "exported_bytes": 2694
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss2.sbat",
+    "bytes": 2231,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss2.sbat",
+    "exported_bytes": 2231
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss3.sbat",
+    "bytes": 2692,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_40k_emd_loss3.sbat",
+    "exported_bytes": 2692
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_40k_emd_loss1.sbat",
+    "bytes": 2325,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_40k_emd_loss1.sbat",
+    "exported_bytes": 2325
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1.sbat",
+    "bytes": 2230,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1.sbat",
+    "exported_bytes": 2230
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1_cosine.sbat",
+    "bytes": 2305,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1_cosine.sbat",
+    "exported_bytes": 2305
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1_linear.sbat",
+    "bytes": 2305,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss1_linear.sbat",
+    "exported_bytes": 2305
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2.sbat",
+    "bytes": 2229,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2.sbat",
+    "exported_bytes": 2229
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine.sbat",
+    "bytes": 2839,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine.sbat",
+    "exported_bytes": 2839
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine_cancer.sbat",
+    "bytes": 3674,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine_cancer.sbat",
+    "exported_bytes": 3674
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine_health.sbat",
+    "bytes": 2934,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_cosine_health.sbat",
+    "exported_bytes": 2934
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_linear.sbat",
+    "bytes": 2356,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss2_linear.sbat",
+    "exported_bytes": 2356
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3.sbat",
+    "bytes": 2214,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3.sbat",
+    "exported_bytes": 2214
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3_cosine.sbat",
+    "bytes": 2819,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3_cosine.sbat",
+    "exported_bytes": 2819
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3_linear.sbat",
+    "bytes": 2819,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_rsna_contrast_emd_loss3_linear.sbat",
+    "exported_bytes": 2819
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k.sbat",
+    "bytes": 2348,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k.sbat",
+    "exported_bytes": 2348
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1.sbat",
+    "bytes": 2573,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1.sbat",
+    "exported_bytes": 2573
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_cosine.sbat",
+    "bytes": 2639,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_cosine.sbat",
+    "exported_bytes": 2639
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_cosine_a100.sbat",
+    "bytes": 2704,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_cosine_a100.sbat",
+    "exported_bytes": 2704
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_linear.sbat",
+    "bytes": 2639,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_linear.sbat",
+    "exported_bytes": 2639
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_linear_a100.sbat",
+    "bytes": 2704,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss1_linear_a100.sbat",
+    "exported_bytes": 2704
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss2.sbat",
+    "bytes": 2574,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss2.sbat",
+    "exported_bytes": 2574
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss2_cosine_cancer.sbat",
+    "bytes": 3377,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss2_cosine_cancer.sbat",
+    "exported_bytes": 3377
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3.sbat",
+    "bytes": 2547,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3.sbat",
+    "exported_bytes": 2547
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_cosine.sbat",
+    "bytes": 2703,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_cosine.sbat",
+    "exported_bytes": 2703
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_cosine_cancer.sbat",
+    "bytes": 3376,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_cosine_cancer.sbat",
+    "exported_bytes": 3376
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_linear.sbat",
+    "bytes": 2638,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_linear.sbat",
+    "exported_bytes": 2638
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_linear_a100.sbat",
+    "bytes": 2703,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_linear_a100.sbat",
+    "exported_bytes": 2703
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_no_smooth.sbat",
+    "bytes": 2707,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_better_vindr_40k_emd_loss3_no_smooth.sbat",
+    "exported_bytes": 2707
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_fft_short.sbat",
+    "bytes": 2606,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_fft_short.sbat",
+    "exported_bytes": 2606
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd35_mv_sbs_lora32_short.sbat",
+    "bytes": 1526,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd35_mv_sbs_lora32_short.sbat",
+    "exported_bytes": 1526
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_meduim.sbat",
+    "bytes": 764,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_meduim.sbat",
+    "exported_bytes": 764
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_meduim_no_aug_mama_percep.sbat",
+    "bytes": 984,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_meduim_no_aug_mama_percep.sbat",
+    "exported_bytes": 984
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_meduim_struct.sbat",
+    "bytes": 912,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_meduim_struct.sbat",
+    "exported_bytes": 912
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_meduim_struct_no_aug.sbat",
+    "bytes": 1020,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_meduim_struct_no_aug.sbat",
+    "exported_bytes": 1020
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_meduim_struct_no_aug_mask.sbat",
+    "bytes": 930,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_meduim_struct_no_aug_mask.sbat",
+    "exported_bytes": 930
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_meduim_struct_no_aug_percep.sbat",
+    "bytes": 975,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_meduim_struct_no_aug_percep.sbat",
+    "exported_bytes": 975
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_meduim_vindr_no_aug.sbat",
+    "bytes": 842,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_meduim_vindr_no_aug.sbat",
+    "exported_bytes": 842
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small.sbat",
+    "bytes": 761,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small.sbat",
+    "exported_bytes": 761
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_dinov2_percep_mask.sbat",
+    "bytes": 1140,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_dinov2_percep_mask.sbat",
+    "exported_bytes": 1140
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_lpips.sbat",
+    "bytes": 1078,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_lpips.sbat",
+    "exported_bytes": 1078
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_lpips_mask.sbat",
+    "bytes": 1140,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_lpips_mask.sbat",
+    "exported_bytes": 1140
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_mama_percep_ema.sbat",
+    "bytes": 1007,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mama_percep_ema.sbat",
+    "exported_bytes": 1007
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_mama_percep_short.sbat",
+    "bytes": 977,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mama_percep_short.sbat",
+    "exported_bytes": 977
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_mask.sbat",
+    "bytes": 1035,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mask.sbat",
+    "exported_bytes": 1035
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_mask_biobert.sbat",
+    "bytes": 1077,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mask_biobert.sbat",
+    "exported_bytes": 1077
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_mask_biomed.sbat",
+    "bytes": 1078,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_mask_biomed.sbat",
+    "exported_bytes": 1078
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_struct_no_aug_percep.sbat",
+    "bytes": 952,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_struct_no_aug_percep.sbat",
+    "exported_bytes": 952
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_small_vindr_struct_no_aug_mama_percep.sbat",
+    "bytes": 965,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_small_vindr_struct_no_aug_mama_percep.sbat",
+    "exported_bytes": 965
+  },
+  {
+    "source": "mammo_sd/scripts/train_sd_tiny.sbat",
+    "bytes": 653,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sd_tiny.sbat",
+    "exported_bytes": 653
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora.sbat",
+    "bytes": 1641,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora.sbat",
+    "exported_bytes": 1641
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16.sbat",
+    "bytes": 1669,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16.sbat",
+    "exported_bytes": 1669
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed.sbat",
+    "bytes": 1631,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed.sbat",
+    "exported_bytes": 1631
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed_1024_cos.sbat",
+    "bytes": 1659,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_1024_cos.sbat",
+    "exported_bytes": 1659
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed_1024_cos_lr1e4.sbat",
+    "bytes": 1680,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_1024_cos_lr1e4.sbat",
+    "exported_bytes": 1680
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed_text.sbat",
+    "bytes": 1708,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text.sbat",
+    "exported_bytes": 1708
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed_text_1024.sbat",
+    "bytes": 1724,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_1024.sbat",
+    "exported_bytes": 1724
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos.sbat",
+    "bytes": 1736,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos.sbat",
+    "exported_bytes": 1736
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos_llr.sbat",
+    "bytes": 1748,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos_llr.sbat",
+    "exported_bytes": 1748
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos_lr1e4.sbat",
+    "bytes": 1757,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_1024_cos_lr1e4.sbat",
+    "exported_bytes": 1757
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_embed_text_cos.sbat",
+    "bytes": 1708,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_embed_text_cos.sbat",
+    "exported_bytes": 1708
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_llr.sbat",
+    "bytes": 1676,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_llr.sbat",
+    "exported_bytes": 1676
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_short.sbat",
+    "bytes": 1655,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_short.sbat",
+    "exported_bytes": 1655
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_short_text.sbat",
+    "bytes": 1754,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_short_text.sbat",
+    "exported_bytes": 1754
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_vindr.sbat",
+    "bytes": 1655,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_vindr.sbat",
+    "exported_bytes": 1655
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora16_vindr_text.sbat",
+    "bytes": 1744,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora16_vindr_text.sbat",
+    "exported_bytes": 1744
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora32_embed_1024.sbat",
+    "bytes": 1647,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora32_embed_1024.sbat",
+    "exported_bytes": 1647
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora32_embed_1024_cos_lr1e4.sbat",
+    "bytes": 1680,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora32_embed_1024_cos_lr1e4.sbat",
+    "exported_bytes": 1680
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora32_embed_text_1024_cos_llr.sbat",
+    "bytes": 1748,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora32_embed_text_1024_cos_llr.sbat",
+    "exported_bytes": 1748
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora32_short.sbat",
+    "bytes": 1827,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora32_short.sbat",
+    "exported_bytes": 1827
+  },
+  {
+    "source": "mammo_sd/scripts/train_sdxl_lora_llr.sbat",
+    "bytes": 1648,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/train_sdxl_lora_llr.sbat",
+    "exported_bytes": 1648
+  },
+  {
+    "source": "mammo_sd/scripts/transfer_dataset.sbat",
+    "bytes": 424,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/transfer_dataset.sbat",
+    "exported_bytes": 424
+  },
+  {
+    "source": "mammo_sd/scripts/tune_csaw_cls_baseline_dinov2_vitb.sbat",
+    "bytes": 6504,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_csaw_cls_baseline_dinov2_vitb.sbat",
+    "exported_bytes": 6504
+  },
+  {
+    "source": "mammo_sd/scripts/tune_csaw_cls_baseline_effinet_b2.sbat",
+    "bytes": 5664,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_csaw_cls_baseline_effinet_b2.sbat",
+    "exported_bytes": 5664
+  },
+  {
+    "source": "mammo_sd/scripts/tune_csaw_cls_baseline_effinet_b5.sbat",
+    "bytes": 6585,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_csaw_cls_baseline_effinet_b5.sbat",
+    "exported_bytes": 6585
+  },
+  {
+    "source": "mammo_sd/scripts/tune_csaw_cls_baseline_r50.sbat",
+    "bytes": 5431,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_csaw_cls_baseline_r50.sbat",
+    "exported_bytes": 5431
+  },
+  {
+    "source": "mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2.sbat",
+    "bytes": 4427,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2.sbat",
+    "exported_bytes": 4427
+  },
+  {
+    "source": "mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2_const.sbat",
+    "bytes": 25767,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2_const.sbat",
+    "exported_bytes": 25767
+  },
+  {
+    "source": "mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2_const_2.sbat",
+    "bytes": 25767,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b2_const_2.sbat",
+    "exported_bytes": 25767
+  },
+  {
+    "source": "mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b5.sbat",
+    "bytes": 4427,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_csaw_mv_cls_baseline_efficinet_b5.sbat",
+    "exported_bytes": 4427
+  },
+  {
+    "source": "mammo_sd/scripts/tune_embed_mv_cls_baseline_dinov2_vitb.sbat",
+    "bytes": 4864,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_embed_mv_cls_baseline_dinov2_vitb.sbat",
+    "exported_bytes": 4864
+  },
+  {
+    "source": "mammo_sd/scripts/tune_embed_mv_cls_baseline_efficinet_b2.sbat",
+    "bytes": 4452,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_embed_mv_cls_baseline_efficinet_b2.sbat",
+    "exported_bytes": 4452
+  },
+  {
+    "source": "mammo_sd/scripts/tune_embed_mv_cls_baseline_efficinet_b5.sbat",
+    "bytes": 4452,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_embed_mv_cls_baseline_efficinet_b5.sbat",
+    "exported_bytes": 4452
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_cls_baseline_dinov2_vitb.sbat",
+    "bytes": 6724,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_dinov2_vitb.sbat",
+    "exported_bytes": 6724
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b2.sbat",
+    "bytes": 6005,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b2.sbat",
+    "exported_bytes": 6005
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b5.sbat",
+    "bytes": 6005,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b5.sbat",
+    "exported_bytes": 6005
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b5_sgd.sbat",
+    "bytes": 6339,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_effinet_b5_sgd.sbat",
+    "exported_bytes": 6339
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_cls_baseline_r50.sbat",
+    "bytes": 3173,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_cls_baseline_r50.sbat",
+    "exported_bytes": 3173
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2.sbat",
+    "bytes": 4675,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2.sbat",
+    "exported_bytes": 4675
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2_const.sbat",
+    "bytes": 24978,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2_const.sbat",
+    "exported_bytes": 24978
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2_const_2.sbat",
+    "bytes": 24978,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b2_const_2.sbat",
+    "exported_bytes": 24978
+  },
+  {
+    "source": "mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b5.sbat",
+    "bytes": 4675,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_rsna_mv_cls_baseline_efficinet_b5.sbat",
+    "exported_bytes": 4675
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_birads_mv_cls_baseline_efficinet_b2.sbat",
+    "bytes": 4474,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_birads_mv_cls_baseline_efficinet_b2.sbat",
+    "exported_bytes": 4474
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_birads_mv_cls_baseline_efficinet_b5.sbat",
+    "bytes": 4474,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_birads_mv_cls_baseline_efficinet_b5.sbat",
+    "exported_bytes": 4474
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_cancer_cls_baseline_dinov2_vitb.sbat",
+    "bytes": 6758,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_cancer_cls_baseline_dinov2_vitb.sbat",
+    "exported_bytes": 6758
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_cancer_cls_baseline_effinet_b2.sbat",
+    "bytes": 5877,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_cancer_cls_baseline_effinet_b2.sbat",
+    "exported_bytes": 5877
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_cancer_cls_baseline_effinet_b5.sbat",
+    "bytes": 5877,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_cancer_cls_baseline_effinet_b5.sbat",
+    "exported_bytes": 5877
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_cancer_cls_baseline_r50.sbat",
+    "bytes": 3634,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_cancer_cls_baseline_r50.sbat",
+    "exported_bytes": 3634
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b2.sbat",
+    "bytes": 4611,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b2.sbat",
+    "exported_bytes": 4611
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b2_const.sbat",
+    "bytes": 10192,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b2_const.sbat",
+    "exported_bytes": 10192
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b5.sbat",
+    "bytes": 4612,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b5.sbat",
+    "exported_bytes": 4612
+  },
+  {
+    "source": "mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b5_const.sbat",
+    "bytes": 10192,
+    "git_state": "tracked",
+    "disposition": "exported",
+    "destination": "workspace/mammo_sd/scripts/tune_vindr_cnacer_mv_cls_baseline_efficinet_b5_const.sbat",
+    "exported_bytes": 10192
+  }
+]

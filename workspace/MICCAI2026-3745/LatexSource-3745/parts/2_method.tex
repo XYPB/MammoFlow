@@ -1,0 +1,61 @@
+\section{Methods}
+
+\input{floats/fig2_method}
+
+We first introduce the Conditional Flow Matching (CFM) image synthesis backbone of \Ours, followed by the novel EMD-driven view alignment module and the multiview EMD constraint loss. An overview of \Ours~is in~\cref{fig:method}. During training, each raw CC/MLO pair and its text prompt are used for the CRF objective, and the real paired images provide the precomputed alignment used to evaluate $\mathcal{L}_{\text{EMD}}$ on the one-step reconstructed pair. During inference, the trained model takes only Gaussian noise and a prompt to generate novel paired views; no ground-truth image or alignment is required.
+
+\subsection{Conditional Flow Matching}
+
+Our multiview mammogram synthesis framework builds upon the conditional rectified flow (CRF) formulation~\cite{liu2022flow,lipman2022flow}, which constructs straight paths between the data distribution and a standard normal distribution. Given a combined multiview mammogram $x=[x_{MLO}, x_{CC}]$ and its corresponding text condition $y$ (\cref{fig:method}), we extract the clean latent representation $z_0$ using a pre-trained variational autoencoder (VAE)~\cite{kingma2013auto}. The linear probability path connecting $z_0$ to standard Gaussian noise $\epsilon \sim \mathcal{N}(0, I)$ is defined as:
+\begin{equation}
+    z_t = (1 - t)z_0 + t\epsilon, \quad t \in [0, 1]
+\end{equation}
+where $t$ represents the continuous timestep. The denoising model, parameterized as $\mathbf{v}_\theta(z_t, t, y)$, is trained to predict the velocity of this deterministic flow~\cite{liu2022flow,esser2024scaling}. Since the target velocity is $\frac{\partial z_t}{\partial t} = \epsilon - z_0$, the CRF objective minimizes the expected squared difference between the predicted velocity and this target trajectory:
+\begin{equation}
+    \mathcal{L}_{\text{CRF}} = \mathbb{E}_{z_0, \epsilon, t, y} \left[ \| \mathbf{v}_\theta(z_t, t, y) - (\epsilon - z_0) \|^2 \right]
+\end{equation}
+During inference, the model generates novel samples by solving the corresponding ordinary differential equation (ODE). Because the defined flow is linear, the predicted velocity directly points toward the clean data, allowing us to approximate the one-step denoised latent $\hat{z}_0$ at any timestep $t$:
+\begin{equation}
+    \hat{z}_0 = z_t - t \mathbf{v}_\theta(z_t, t, y)
+\end{equation}
+
+\subsection{EMD-Driven Alignment}
+
+Unlike CC views, MLO projections are captured at an angle and routinely include the pectoral muscle to visualize the chest wall. Consequently, the anatomical anteroposterior (AP) axis in the MLO view is inherently tilted relative to the image grid. Furthermore, view-specific, non-rigid breast compression introduces additional morphological variations. These characteristics make the direct comparison of spatial intensity values across raw mammograms geometrically inconsistent. 
+
+To resolve this, we propose an EMD-driven alignment module (\cref{fig:method}). We first preprocess the raw images by removing text labels via Otsu thresholding, cropping the image to the breast region. For the MLO view, we apply the Hough transform to detect the pectoral muscle boundary and mask this region with zero intensity to prevent it from skewing the tissue distribution.
+
+Next, we align the two views such that their AP axes are parallel to the horizontal image axis. Based on standard imaging protocols, we can assume that the CC view's AP axis is already horizontally aligned~\cite{sweeney2018review}. Therefore, we restrict our geometric alignment to a 2D affine subspace consisting of a rotation angle $\theta$ and a horizontal translation $\tau$ applied to the MLO view.
+Since we trimmed the excess region and resized the MLO image after the affine transform, the stretch term is also considered implicitly.
+We denote this affine transformation as $\mathcal{A}(x_{MLO}; \theta, \tau)$. 
+To evaluate the alignment quality, we measure the divergence between the 1D AP-axis tissue distributions. Let $\Phi(\cdot)$ denote the differentiable 1D projection operator, which sums the raw pixel intensities vertically at each position along the AP axis and normalizes by total image intensity. To account for non-rigid tissue deformation, $\Phi(\cdot)$ includes a horizontal 1D Gaussian smoothing filter, providing spatial relaxation. We utilize the Earth Mover's Distance (EMD) to quantify the tissue correlation, which is defined as:
+\begin{equation}
+    \text{EMD}(p, q) = \textstyle\sum_{i=1}^{W} |P[i] - Q[i]|
+\end{equation}
+where $P$ and $Q$ are the cumulative distribution functions of the normalized tissue distributions $p$ and $q$, respectively, and $W$ is the image width.
+Unlike Jensen-Shannon divergence (JSD), 
+EMD explicitly penalizes the physical displacement of tissue along the AP axis, ensuring continuous and stable training gradients.
+
+Because there are only two degrees of freedom ($\theta, \tau$), we formulate the alignment as a discrete optimization problem, using grid search to find the optimal parameters $\hat{\theta}$ and $\hat{\tau}$ that minimize the distributional distance between the views:
+\begin{equation}
+    (\hat{\theta}, \hat{\tau}) = \underset{\theta, \tau}{\arg\min}~\text{EMD}\big(\Phi(x_{CC}), \Phi(\mathcal{A}(x_{MLO}; \theta, \tau))\big)
+\end{equation}
+By heuristically bounding the search ranges for $\theta$ and $\tau$ based on physical imaging protocols, we ensure the search space is highly compressed, resulting in a computationally lightweight alignment process.
+
+\subsection{Multiview EMD Regularization}
+
+The EMD-driven alignment module provides the optimal transformation parameters $(\hat{\theta}, \hat{\tau})$ for the ground-truth image pair. We leverage this geometric prior to guide the training of the rectified flow model. Because the physical tissue constraint must be evaluated in the image domain, we first decode the predicted clean latent $\hat{z}_0$ to obtain reconstructed dual-view mammograms $\hat{x} = [\hat{x}_{CC}, \hat{x}_{MLO}]$. 
+
+To ensure the synthesized views maintain anatomically consistent 3D breast anatomy, we optimize the EMD between the generated views during training. Since the prediction $\hat{x}$ is spatially anchored to the ground-truth $x$ conditioning, we can directly apply the precomputed optimal alignment parameters $(\hat{\theta}, \hat{\tau})$ to the generated MLO view. Similarly, we reuse the precomputed Otsu thresholding mask and pectoral region mask so that this process is differentiable. We implement this affine transformation $\mathcal{A}(\cdot)$ using differentiable grid sampling, allowing the gradient to flow back through the VAE decoder. The self-consistency EMD loss for the generated mammogram pair is defined as:
+\begin{equation}
+    \mathcal{L}_{\text{EMD}} = \text{EMD}\big(\Phi(\hat{x}_{CC}), \Phi(\mathcal{A}(\hat{x}_{MLO}; \hat{\theta}, \hat{\tau}))\big)
+\end{equation}
+
+\noindent\textbf{Temporal Loss Scheduler.} 
+During CRF training, the model predicts the clean latent $\hat{z}_0$ in a single step from timestep $t$. While the deterministic nature of flow matching ensures the velocity vector points toward the original data, one-step predictions from high-noise timesteps (large $t$) often lack structural fidelity. Because the EMD loss relies on anatomical geometry, applying it to highly blurry predictions is uninformative and can destabilize training. 
+To mitigate the influence of poorly structured $\hat{x}$ at high noise levels, we introduce a temporal loss scheduler. We apply a cosine decay schedule based on the continuous timestep $t \in [0, 1]$ to suppress the EMD penalty at large $t$ and upweight it as $t$ approaches $0$. 
+Our final optimization objective is thus formulated as:
+\begin{equation}
+    \mathcal{L} = \mathcal{L}_{\text{CRF}} + \tfrac{\lambda}{2}\big(\cos(\pi t) + 1\big) \mathcal{L}_{\text{EMD}},
+\end{equation}
+where $\lambda$ is the weight of $\mathcal{L}_{\text{EMD}}$. The $\mathcal{L}_{\text{EMD}}$ is effective only during training, making it a plug-and-play module for general flow-matching models. Moreover, our method brings no extra cost during inference.

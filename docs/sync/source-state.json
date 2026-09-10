@@ -1,0 +1,20 @@
+{
+  "MammoFlow": {
+    "head": "54a41101d69628d93b686d4ddeac493f8089aaec",
+    "branch": "main",
+    "status": "",
+    "remote": "git@github.com:XYPB/MammoFlow.git"
+  },
+  "mammo_sd": {
+    "head": "379b5d9764a44f143902ee7d0e9225107ebd36a0",
+    "branch": "master",
+    "status": "",
+    "remote": "git@github.com:XYPB/mammo_sd.git"
+  },
+  "MammoFlow-gh-pages": {
+    "head": "187d63b2881a00b29851297efd9a0bbdec5c5b1b",
+    "branch": "gh-pages",
+    "status": "",
+    "remote": "git@github.com:XYPB/MammoFlow.git"
+  }
+}

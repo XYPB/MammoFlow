@@ -1,0 +1,18 @@
+Changes After Review for Paper 3745
+
+- Unanonymized the manuscript by replacing the anonymized author and affiliation block with the final author list, Yale affiliations, corresponding author emails, and author running head.
+- Replaced the abstract footnote stating that code and pretrained models would be released with the public release URL: https://github.com/XYPB/MammoFlow.
+- Revised the Introduction to better motivate the clinical need for anatomically consistent paired CC/MLO mammogram synthesis in data-limited and class-imbalanced settings.
+- Clarified the relationship to prior work by noting that standard augmentation and tumor artifacting operate on existing ground-truth images, that single-view synthesis lacks CC/MLO consistency, that view translation requires a ground-truth reference view, and that Mammo-RGB does not explicitly model the physical multiview relationship.
+- Expanded the Methods overview to explicitly distinguish training from inference: training uses raw paired mammograms and text prompts for the CRF objective and uses precomputed real-pair alignment to evaluate the EMD regularizer on one-step reconstructed images, while inference uses only Gaussian noise and a prompt with no ground-truth image or alignment.
+- Clarified that the affine alignment and pectoral/foreground preprocessing are training-time priors for the EMD loss, and that the model incurs no additional alignment cost during inference.
+- Clarified how spatial relaxation with 1D Gaussian smoothing accounts for non-rigid breast compression when comparing AP-axis tissue distributions.
+- Refined the EMD/JSD evaluation definition by specifying the relative absolute difference in mean divergence, Delta D = 100% * |mean(D_syn) - mean(D_GT)| / mean(D_GT), where D is EMD or JSD.
+- Clarified that affine alignment is applied only for computing paired EMD/JSD metrics; FID, FrD, downstream classification, reader-study evaluation, and qualitative image inspection use raw synthetic images.
+- Revised the downstream-task description to specify binary breast cancer classification, prompt-controlled malignant generation, fine-tuning on malignant cases, and use of synthetic malignant pairs to balance classifier training.
+- Updated the qualitative-results caption to specify that Fig. 3 shows two random CC/MLO synthetic pairs generated from Gaussian noise with the same prompt per method, includes GT images in the first column, and shows the aligned view and AP-axis distribution for the second case.
+- Updated the downstream-classification result wording to explicitly state breast cancer classification AUC improvement.
+- Added Acknowledgments and Disclosure of Interests statements in the Springer LNCS camera-ready style.
+- Removed stale anonymized-submission comments, obsolete commented table values, old figure-spacing comments, duplicate bibliography content, and color/shaded table emphasis from the LaTeX source for camera-ready compliance.
+- Updated citations and bibliography entries to support the revised discussion of data augmentation, tumor artifacting, and CSAW data.
+- Recompiled the final PDF as Paper-3745.pdf and verified that the build has no undefined references, no undefined citations, and no overfull boxes.

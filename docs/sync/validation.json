@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "errors": [],
+  "inventory_files": 512,
+  "exported_files": 444,
+  "omitted_files": 68,
+  "artifact_checksums_verified": 17,
+  "local_doc_links_and_html_assets_checked": 38,
+  "tex_input_references_checked": 32,
+  "python_files_syntax_checked": 105,
+  "notebook_outputs_inventoried": 225,
+  "notebook_text_records_retained": 218,
+  "credential_pattern_scan": "tracked UTF-8 text plus extracted PDF text; no values printed",
+  "experiments_executed": false,
+  "limitations": [
+    "Pattern-based secret detection is not proof of absence.",
+    "External web links not revalidated; historical references preserved.",
+    "Remote datasets, weights and cluster status not accessible for verification."
+  ],
+  "source_repositories_preserved": [
+    "MammoFlow",
+    "mammo_sd",
+    "MammoFlow-gh-pages"
+  ],
+  "all_original_file_sizes_unchanged": true,
+  "export_differences_reviewed": [
+    "MammoFlow/README.md",
+    "MammoFlow/extract_denoised_steps.py",
+    "MammoFlow/dataset/csaw.py",
+    "mammo_sd/extract_denoised_steps.py",
+    "mammo_sd/pectoral-segmentation.ipynb",
+    "mammo_sd/plot_miccai.ipynb",
+    "mammo_sd/prepare_csaw_dataset.py",
+    "mammo_sd/test.ipynb",
+    "mammo_sd/dataset/constants_val.py",
+    "mammo_sd/dataset/csaw.py",
+    "mammo_sd/models/utils.py"
+  ],
+  "release_history_credential_scan": {
+    "blobs": 60,
+    "findings": 0,
+    "scope": "two existing main-branch commits; legacy repository history not imported"
+  },
+  "new_handoff_and_release_edit_whitespace_check": "pass",
+  "archive_whitespace": "Existing whitespace in historical source/build files preserved; not normalized during sync.",
+  "job_inspection": {
+    "local_training_processes_observed": false,
+    "ssh_control_socket": "absent",
+    "cluster_queue_query": "failed: hostname bouchet.ycrc.yale.edu could not resolve",
+    "remote_job_ids": null,
+    "watcher_created": false
+  }
+}

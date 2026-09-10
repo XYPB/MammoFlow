@@ -1,0 +1,37 @@
+\section{Experiments}
+\label{sec:experiment}
+
+\input{floats/tab1_main}
+\input{floats/tab2_ablation}
+
+\subsection{Experimental Settings} 
+
+\noindent\textbf{Datasets.} We evaluate our method on three public mammography datasets: (1) \textbf{CSAW}~\cite{Strand2022CSAW-CC} contains 98k paired mammograms, including 740 cases with visible cancer based on segmentation masks (80\%/20\% train/test split). (2) \textbf{VinDr}~\cite{nguyen2023vindr} includes 20k paired mammograms with $\sim$1k cancer cases (official train/test split). (3) \textbf{RSNA}~\cite{rsna-breast-cancer-detection} provides 54k images and $\sim$1k cancer cases (85\%/15\% train/test split). All images are resized to $512 \times 512$. 
+
+\noindent\textbf{Implementation.} We use a pre-trained Stable Diffusion 3.5 Medium~\cite{esser2024scaling} backbone. We freeze all components except the Multimodal Diffusion Transformer (MMDiT) at training. Multiview mammograms are spatially concatenated along the horizontal axis. We fine-tune the model in half-precision on a single NVIDIA H200 GPU using the AdamW optimizer, a constant learning rate of $1\times10^{-6}$, and a batch size of 16 for 40k steps. For the EMD-driven alignment, the search space for $\theta$ is $[-10^\circ, 10^\circ]$ with a $2^\circ$ step size and for $\tau$ is $[-64, 64]$ pixels with an 8-pixel step size. The initial $\mathcal{L}_{\text{EMD}}$ weight is set to $\lambda=0.1$ and applied with a cosine decay scheduler. Inference is performed using 100 steps, sampling 1k images for downstream evaluation. A fixed random seed of 42 is used throughout the experiment.
+We train the downstream classifier with a learning rate of $1\times10^{-3}$, a weight decay of $0.1$, and a batch size of 32 for 25 epochs on each dataset.
+
+\noindent\textbf{Baselines.} We compare our approach against \textbf{CA3D-Diff}~\cite{li2025bidirectional}, a view-to-view translation model requiring an oracle reference, and \textbf{Mammo-RGB}~\cite{garza2025mammorgb}, a simultaneous multiview generation method reproduced by ourselves with the same backbone. We also include a \textbf{Vanilla} baseline without the proposed $\mathcal{L}_{\text{EMD}}$.
+
+\noindent\textbf{Metrics.} Models are evaluated on two aspects: (1) \textit{Image Quality}, measured via \textbf{FID}~\cite{Seitzer2020FID} for overall image quality and \textbf{FrD}~\cite{konz2026frd} for radiomic feature consistency relevant to diagnosis; (2) \textit{Multiview Correspondence}, evaluated as the relative percentage difference in mean divergence between the generated and the ground truth (GT) AP-axis tissue distribution: $\Delta D = 100\% \times \frac{|\text{mean}(D_{syn}) - \text{mean}(D_{GT})|}{\text{mean}(D_{GT})}$, where $D$ denotes either $\text{EMD}$ or $\text{JSD}$. We apply affine alignment only when computing EMD/JSD for paired images; all other evaluations use raw synthetic images.
+
+\noindent\textbf{Downstream Tasks.} To evaluate practical utility, we fine-tune our model on malignant cases to synthesize cancerous data distributions, where the prompt controls the malignancy. We then train an EfficientNet-B2~\cite{tan2019efficientnet} multiview binary cancer classifier (concatenating view features into an MLP) by augmenting the real dataset with 1k and 5k synthetic malignant pairs. Additionally, two expert radiologists performed a blinded reader study on 80 multiview mammograms (20 pairs per method). For each pair, they assessed authenticity (real vs. synthetic) and anatomical pairing correctness across views.
+
+\subsection{Results}
+
+\input{floats/tab3_4_human_classification}
+
+\noindent\textbf{Quantitative Evaluation.} Main results are in~\cref{tab:main}. Computing FID and FrD between two subsets of the GT test set establishes an oracle lower bound. To validate our multiview alignment metrics, we evaluate randomly shuffled GT pairs, observing a significant increase in both $\Delta$EMD and $\Delta$JSD ($p < 0.0001$, Mann-Whitney $U$ test), confirming these metrics accurately capture geometric misalignment. 
+Our \Ours~consistently outperforms other multiview generation methods in both image quality and multiview correspondence. Notably, no significant difference was found comparing the EMD distribution of our synthetic pairs against the ground truth on the CSAW dataset ($p=0.3089$, Mann-Whitney $U$ test), confirming the high geometric fidelity of our generations. The addition of $\mathcal{L}_{\text{EMD}}$ not only improves cross-view tissue correlation but also improves overall radiomic fidelity compared to the vanilla baseline. While CA3D-Diff achieves slightly lower FrD scores on the VinDr and RSNA datasets, this is expected as it relies on an oracle ground truth reference image. However, CA3D-Diff still exhibits inferior multiview correspondence because it assumes a fixed $45^\circ$ rigid rotation between views, ignoring the patient-specific adjustments made in clinical practice. Mammo-RGB fails to match our alignment performance, as stacking views in color channels inherently ignores explicit spatial correlation.
+
+\noindent\textbf{Ablation Study.} \cref{tab:ablation} highlights the contribution of each component. Unconstrained paired generation (w/o $\mathcal{L}_{\text{EMD}}$) degrades both structural anatomy and image quality. Applying the EMD loss with a constant weight distorts breast structures due to harmful gradient signals at high-noise timesteps. Removing the Gaussian spatial relaxation limits the ability to handle non-rigid tissue deformation. Among temporal schedulers, cosine decay performs best by mainly penalizing structural divergence only at low-noise timesteps. $\mathcal{L}_{EMD}$ weight of $\lambda=0.1$ achieves the best balance between visual fidelity and geometric alignment.
+
+\input{floats/fig3_visualization}
+
+\noindent\textbf{Downstream Classification.} As reported in~\cref{tab:classification}, incorporating our synthetic images improves the breast cancer classification AUC by up to 5\% on CSAW, demonstrating the high diagnostic value of our generated anatomies.
+
+\noindent\textbf{Reader Study.} \cref{tab:human_eval} shows experts can easily identify GT images. Among the generative models, \Ours~was the most deceptive, with $37.5\%$ of images rated as real. Furthermore, our generated pairs achieved a $97.5\%$ pairing success rate, surpassing the oracle-guided CA3D-Diff framework.
+
+\noindent\textbf{Qualitative Results.} Visual comparisons in~\cref{fig:visualize} confirm that our method demonstrates the most anatomically consistent multiview generation. Baselines frequently synthesize artifacts (\eg, contours of the other view in Mammo-RGB samples) or localized structures (\eg, high-density tissue) in one view that are absent in the other (orange arrows). The plotted AP-axis distributions further demonstrate this: while our synthesized distributions closely mirror the native mass distributions of the GT data, other methods show obvious tissue density mismatches along the projection axis (purple arrows).
+
+
