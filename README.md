@@ -199,7 +199,47 @@ Use `--use_wandb` to enable Weights & Biases logging for downstream classificati
 
 ## Pretrained Weights
 
-We are working on the pretrained model, and it will be released soon.
+Full-finetune SD3.5 medium transformer checkpoints for the three datasets are available on [Google Drive](https://drive.google.com/drive/folders/1bko5zkFNmKtyAmJIxMkRYYyUAxUFychm?usp=sharing):
+
+| Dataset | Archive |
+| --- | --- |
+| CSAW | `sd35-mv-sbs-fft-csaw-better-40k-emd-1e-1-cosine-ccfix.zip` |
+| VinDr-Mammo | `sd35-mv-sbs-fft-vindr-better-40k-emd-1e-1-cosine-ccfix.zip` |
+| RSNA | `sd35-mv-sbs-fft-rsna-better-contrast-emd-1e-1-cosine-ccfix.zip` |
+
+These checkpoints were retrained after the original paper checkpoints were lost. They use the paper configuration described in [Training](#training) and the code in this repository, which corrects the CC/MLO view assignment in the EMD alignment loss for MLO-first pairs. Generation metrics may therefore differ from those reported in the paper.
+
+Each archive is about 8.3 GB and unpacks to one run directory:
+
+```text
+<run-name>/
+  transformer/config.json
+  transformer/diffusion_pytorch_model.safetensors
+  SHA256SUMS
+```
+
+Check the download and the unpacked weights:
+
+```bash
+sha256sum -c SHA256SUMS_zips.txt   # from the Drive folder
+unzip sd35-mv-sbs-fft-vindr-better-40k-emd-1e-1-cosine-ccfix.zip
+(cd sd35-mv-sbs-fft-vindr-better-40k-emd-1e-1-cosine-ccfix/transformer && sha256sum -c ../SHA256SUMS)
+```
+
+Expected archive checksums:
+
+```text
+c681854626250e2c951b6914421a5473dc07e016695143340a7bd981843f069e  sd35-mv-sbs-fft-csaw-better-40k-emd-1e-1-cosine-ccfix.zip
+dbd8edf33d6300f854d488f4ba3b01eba593afd2c5ea4c377c00066a69a35edb  sd35-mv-sbs-fft-vindr-better-40k-emd-1e-1-cosine-ccfix.zip
+9367b55039e432a539ee2d6112affee596bfcd4170ca427a804a632ba8b39ea5  sd35-mv-sbs-fft-rsna-better-contrast-emd-1e-1-cosine-ccfix.zip
+```
+
+Point `RUN_DIR` at the unpacked directory to generate images with the [Inference](#inference) scripts:
+
+```bash
+export RUN_DIR=/path/to/sd35-mv-sbs-fft-vindr-better-40k-emd-1e-1-cosine-ccfix
+bash scripts/infer_vindr.sh
+```
 
 ## Citation
 

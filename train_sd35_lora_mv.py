@@ -642,6 +642,22 @@ def extract_info_from_caption(caption):
         return "unknown", "unknown", "unknown"
 
 
+def first_image_is_cc(prompt, force_cc_first=False):
+    """Whether the first (left) half of a same-side paired image is the CC view.
+
+    The paired caption names both views ("... the first image is mlo view and the second image is
+    cc view."), so the earlier substring test `' cc ' in prompt` was always True and swapped CC/MLO
+    in the EMD alignment loss for every MLO-first pair. Parse the first view instead; captions
+    without it (e.g. bilateral pairs) keep the old behaviour.
+    """
+    if force_cc_first:
+        return True
+    match = re.search(r"the first image is (cc|mlo) view", prompt.lower())
+    if match is not None:
+        return match.group(1) == "cc"
+    return " cc " in prompt.lower()
+
+
 def import_model_class(
     pretrained_model_name_or_path: str, revision: str, subfolder="text_encoder"
 ):
@@ -1565,7 +1581,7 @@ def main(args):
         for i in range(len(examples)):
             cur_tensor = examples[i]["pixel_values"].unsqueeze(0)  # (1, C, H, 2W)
             cur_prompt = examples[i]["prompts"]
-            cc_first = args.cc_first or (' cc ' in cur_prompt.lower())
+            cc_first = first_image_is_cc(cur_prompt, force_cc_first=args.cc_first)
 
             if cc_first:
                 cc_tensor = cur_tensor[:, :, :, : args.resolution]
